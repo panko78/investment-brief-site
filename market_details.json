@@ -1,690 +1,290 @@
 {
-  "updated_at": "2026-12-02T02:06:20.461470+08:00",
+  "updated_at": "2026-12-02T03:50:55.725450+08:00",
   "data_date": "2026-12-01",
   "benchmark": "上证指数000001；未复权收盘收益，超额为百分点差",
-  "sector_scope": "动态行业资金榜；完整历史抓取不足或历史资金端点出现与同日排名冲突的零值，仅展示最近完成交易日中3/5/10日窗口完整的行业。",
+  "sector_scope": "动态行业资金榜：按当前资金排名选取前8个行业，再用完整交易日历史计算3/5/10日持续性。",
   "limit_scope": "东方财富涨停专题池；接口文档注明不含ST及科创板，未验证北交所完整覆盖。与新闻口径独立；封板资金为快照",
   "etf_scope": "上交所ETF官方份额；若最新交易日尚未发布，则显示最近两个已核验统计日并明确日期。份额单位为份，差值不是人民币净申购金额",
   "sectors": [
     {
-      "code": null,
-      "name": "银行",
+      "code": "BK1027",
+      "name": "小金属",
       "data_date": "2026-12-01",
-      "return_pct": 1.43,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 6179000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
+      "close": 2979.95,
+      "return_pct": 3.12,
+      "turnover_yuan": 30988133519.0,
+      "turnover_pct": 4.44,
+      "day_net_yuan": 0.0,
       "windows": {
         "3": {
-          "net_yuan": 1487000000.0,
-          "inflow_days": null,
-          "return_pct": 1.14,
-          "excess_pct_point": null,
+          "net_yuan": 3004395696.0,
+          "inflow_days": 3,
+          "return_pct": 14.954788834539468,
+          "excess_pct_point": 9.883000334504954,
           "observed_flow_days": 3
         },
         "5": {
-          "net_yuan": 2467000000.0,
-          "inflow_days": null,
-          "return_pct": 3.14,
-          "excess_pct_point": null,
+          "net_yuan": 2552450336.0,
+          "inflow_days": 4,
+          "return_pct": 10.736409478898402,
+          "excess_pct_point": 7.78153160539592,
           "observed_flow_days": 5
         },
         "10": {
-          "net_yuan": 1620000000.0,
-          "inflow_days": null,
-          "return_pct": 1.67,
-          "excess_pct_point": null,
+          "net_yuan": -1056351296.0,
+          "inflow_days": 5,
+          "return_pct": 2.3352049314033563,
+          "excess_pct_point": 0.42033624385837687,
           "observed_flow_days": 10
         }
-      }
+      },
+      "turnover_vs_prev20": 1.652346064538377,
+      "net_to_turnover_pct": 0.0
     },
     {
-      "code": null,
-      "name": "白色家电",
+      "code": "BK1202",
+      "name": "房地产",
       "data_date": "2026-12-01",
-      "return_pct": -1.58,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 1243000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
+      "close": 1669.13,
+      "return_pct": 0.94,
+      "turnover_yuan": 16248969999.0,
+      "turnover_pct": 2.38,
+      "day_net_yuan": 0.0,
       "windows": {
         "3": {
-          "net_yuan": 523000000.00000006,
-          "inflow_days": null,
-          "return_pct": -0.6,
-          "excess_pct_point": null,
+          "net_yuan": 1542113488.0,
+          "inflow_days": 3,
+          "return_pct": 7.118424345884056,
+          "excess_pct_point": 2.0466358458495426,
           "observed_flow_days": 3
         },
         "5": {
-          "net_yuan": 118000000.0,
-          "inflow_days": null,
-          "return_pct": -1.76,
-          "excess_pct_point": null,
+          "net_yuan": 1176006784.0,
+          "inflow_days": 3,
+          "return_pct": 5.038827986356731,
+          "excess_pct_point": 2.0839501128542492,
           "observed_flow_days": 5
         },
         "10": {
-          "net_yuan": 1076000000.0,
-          "inflow_days": null,
-          "return_pct": -1.12,
-          "excess_pct_point": null,
+          "net_yuan": -396493824.0,
+          "inflow_days": 3,
+          "return_pct": -0.8582900723458242,
+          "excess_pct_point": -2.7731587598908036,
           "observed_flow_days": 10
         }
-      }
+      },
+      "turnover_vs_prev20": 1.5896583772055903,
+      "net_to_turnover_pct": 0.0
     },
     {
-      "code": null,
-      "name": "白酒",
+      "code": "BK1288",
+      "name": "金属新材料",
       "data_date": "2026-12-01",
+      "close": 4598.9,
+      "return_pct": 3.7,
+      "turnover_yuan": 12918943642.0,
+      "turnover_pct": 4.19,
+      "day_net_yuan": 0.0,
+      "windows": {
+        "3": {
+          "net_yuan": 1216998944.0,
+          "inflow_days": 3,
+          "return_pct": 20.157286931075923,
+          "excess_pct_point": 15.08549843104141,
+          "observed_flow_days": 3
+        },
+        "5": {
+          "net_yuan": 935130133.0,
+          "inflow_days": 3,
+          "return_pct": 12.410386270920037,
+          "excess_pct_point": 9.455508397417557,
+          "observed_flow_days": 5
+        },
+        "10": {
+          "net_yuan": 147775461.0,
+          "inflow_days": 3,
+          "return_pct": 5.700698940671622,
+          "excess_pct_point": 3.785830253126643,
+          "observed_flow_days": 10
+        }
+      },
+      "turnover_vs_prev20": 2.121782990544107,
+      "net_to_turnover_pct": 0.0
+    },
+    {
+      "code": "BK1235",
+      "name": "环境治理",
+      "data_date": "2026-12-01",
+      "close": 2003.58,
+      "return_pct": 0.19,
+      "turnover_yuan": 11040095870.0,
+      "turnover_pct": 1.95,
+      "day_net_yuan": 0.0,
+      "windows": {
+        "3": {
+          "net_yuan": 655976192.0,
+          "inflow_days": 3,
+          "return_pct": 8.96720509055311,
+          "excess_pct_point": 3.8954165905185967,
+          "observed_flow_days": 3
+        },
+        "5": {
+          "net_yuan": 316266416.0,
+          "inflow_days": 3,
+          "return_pct": 4.932439509793651,
+          "excess_pct_point": 1.9775616362911697,
+          "observed_flow_days": 5
+        },
+        "10": {
+          "net_yuan": -1465388256.0,
+          "inflow_days": 3,
+          "return_pct": -2.6116628023973076,
+          "excess_pct_point": -4.526531489942287,
+          "observed_flow_days": 10
+        }
+      },
+      "turnover_vs_prev20": 1.2023358367650852,
+      "net_to_turnover_pct": 0.0
+    },
+    {
+      "code": "BK1287",
+      "name": "工业金属",
+      "data_date": "2026-12-01",
+      "close": 2522.91,
+      "return_pct": 0.13,
+      "turnover_yuan": 23002496675.0,
+      "turnover_pct": 1.46,
+      "day_net_yuan": 0.0,
+      "windows": {
+        "3": {
+          "net_yuan": 2726376672.0,
+          "inflow_days": 3,
+          "return_pct": 8.251523212906541,
+          "excess_pct_point": 3.179734712872028,
+          "observed_flow_days": 3
+        },
+        "5": {
+          "net_yuan": 2263237440.0,
+          "inflow_days": 4,
+          "return_pct": 4.962494227480918,
+          "excess_pct_point": 2.0076163539784364,
+          "observed_flow_days": 5
+        },
+        "10": {
+          "net_yuan": -1842342256.0,
+          "inflow_days": 5,
+          "return_pct": -2.8966541835214854,
+          "excess_pct_point": -4.811522871066465,
+          "observed_flow_days": 10
+        }
+      },
+      "turnover_vs_prev20": 0.8602833836396557,
+      "net_to_turnover_pct": 0.0
+    },
+    {
+      "code": "BK0471",
+      "name": "化学纤维",
+      "data_date": "2026-12-01",
+      "close": 14206.0,
+      "return_pct": 0.38,
+      "turnover_yuan": 3283266407.0,
+      "turnover_pct": 1.47,
+      "day_net_yuan": 0.0,
+      "windows": {
+        "3": {
+          "net_yuan": 81146714.0,
+          "inflow_days": 2,
+          "return_pct": 9.236589566929144,
+          "excess_pct_point": 4.164801066894631,
+          "observed_flow_days": 3
+        },
+        "5": {
+          "net_yuan": -136299934.0,
+          "inflow_days": 2,
+          "return_pct": 4.708954657322528,
+          "excess_pct_point": 1.7540767838200466,
+          "observed_flow_days": 5
+        },
+        "10": {
+          "net_yuan": -417974631.0,
+          "inflow_days": 3,
+          "return_pct": -3.0418354755222587,
+          "excess_pct_point": -4.956704163067238,
+          "observed_flow_days": 10
+        }
+      },
+      "turnover_vs_prev20": 1.1910024348674788,
+      "net_to_turnover_pct": 0.0
+    },
+    {
+      "code": "BK1015",
+      "name": "能源金属",
+      "data_date": "2026-12-01",
+      "close": 571.1,
       "return_pct": 0.89,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 1026000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
+      "turnover_yuan": 10460341845.0,
+      "turnover_pct": 4.06,
+      "day_net_yuan": 0.0,
       "windows": {
         "3": {
-          "net_yuan": -46000000.0,
-          "inflow_days": null,
-          "return_pct": -0.93,
-          "excess_pct_point": null,
+          "net_yuan": 1207701616.0,
+          "inflow_days": 2,
+          "return_pct": 11.64763841101033,
+          "excess_pct_point": 6.575849910975817,
           "observed_flow_days": 3
         },
         "5": {
-          "net_yuan": -71000000.0,
-          "inflow_days": null,
-          "return_pct": -3.34,
-          "excess_pct_point": null,
+          "net_yuan": 577780544.0,
+          "inflow_days": 2,
+          "return_pct": 5.575479720486554,
+          "excess_pct_point": 2.620601846984072,
           "observed_flow_days": 5
         },
         "10": {
-          "net_yuan": 2757000000.0,
-          "inflow_days": null,
-          "return_pct": 9.16,
-          "excess_pct_point": null,
+          "net_yuan": -198370627.0,
+          "inflow_days": 4,
+          "return_pct": 1.9075319855106132,
+          "excess_pct_point": -0.007336702034366205,
           "observed_flow_days": 10
         }
-      }
+      },
+      "turnover_vs_prev20": 1.3478682016096335,
+      "net_to_turnover_pct": 0.0
     },
     {
-      "code": null,
+      "code": "BK0428",
       "name": "电力",
       "data_date": "2026-12-01",
-      "return_pct": -0.93,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 760000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
+      "close": 17091.61,
+      "return_pct": 0.23,
+      "turnover_yuan": 26664253798.0,
+      "turnover_pct": 1.0,
+      "day_net_yuan": 0.0,
       "windows": {
         "3": {
-          "net_yuan": -593000000.0,
-          "inflow_days": null,
-          "return_pct": -2.08,
-          "excess_pct_point": null,
+          "net_yuan": 102478992.0,
+          "inflow_days": 1,
+          "return_pct": 5.290389907366744,
+          "excess_pct_point": 0.21860140733223066,
           "observed_flow_days": 3
         },
         "5": {
-          "net_yuan": 1932999999.9999998,
-          "inflow_days": null,
-          "return_pct": -1.78,
-          "excess_pct_point": null,
+          "net_yuan": -192901200.0,
+          "inflow_days": 2,
+          "return_pct": 3.1376477297070604,
+          "excess_pct_point": 0.18276985620457875,
           "observed_flow_days": 5
         },
         "10": {
-          "net_yuan": -1184000000.0,
-          "inflow_days": null,
-          "return_pct": 1.08,
-          "excess_pct_point": null,
+          "net_yuan": -2214103664.0,
+          "inflow_days": 2,
+          "return_pct": -1.920715331751044,
+          "excess_pct_point": -3.8355840192960233,
           "observed_flow_days": 10
         }
-      }
-    },
-    {
-      "code": null,
-      "name": "煤炭开采加工",
-      "data_date": "2026-12-01",
-      "return_pct": -0.53,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 501000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": -1507000000.0,
-          "inflow_days": null,
-          "return_pct": -2.93,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": 274000000.0,
-          "inflow_days": null,
-          "return_pct": -0.29,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": 119000000.0,
-          "inflow_days": null,
-          "return_pct": -3.01,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "保险",
-      "data_date": "2026-12-01",
-      "return_pct": 1.2,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 484000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": -284000000.0,
-          "inflow_days": null,
-          "return_pct": -1.22,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": -252999999.99999997,
-          "inflow_days": null,
-          "return_pct": -1.9,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": -335000000.0,
-          "inflow_days": null,
-          "return_pct": 0.29,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "通信服务",
-      "data_date": "2026-12-01",
-      "return_pct": -0.56,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 420000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": -59000000.0,
-          "inflow_days": null,
-          "return_pct": 1.42,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": -79000000.0,
-          "inflow_days": null,
-          "return_pct": -1.22,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": -482000000.0,
-          "inflow_days": null,
-          "return_pct": 1.7,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "养殖业",
-      "data_date": "2026-12-01",
-      "return_pct": 0.87,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 363000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": -256000000.0,
-          "inflow_days": null,
-          "return_pct": 0.94,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": 342000000.0,
-          "inflow_days": null,
-          "return_pct": 0.99,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": -91000000.0,
-          "inflow_days": null,
-          "return_pct": 5.47,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "石油加工贸易",
-      "data_date": "2026-12-01",
-      "return_pct": -0.69,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 250999999.99999997,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": -964000000.0,
-          "inflow_days": null,
-          "return_pct": -0.8,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": 132000000.0,
-          "inflow_days": null,
-          "return_pct": -2.52,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": 320000000.0,
-          "inflow_days": null,
-          "return_pct": -0.8,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "轨交设备",
-      "data_date": "2026-12-01",
-      "return_pct": -0.93,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 146000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": -32000000.0,
-          "inflow_days": null,
-          "return_pct": 0.51,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": 495000000.0,
-          "inflow_days": null,
-          "return_pct": -0.83,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": 189000000.0,
-          "inflow_days": null,
-          "return_pct": -0.02,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "公路铁路运输",
-      "data_date": "2026-12-01",
-      "return_pct": -0.73,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 110000000.00000001,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": -549000000.0,
-          "inflow_days": null,
-          "return_pct": -0.65,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": 217000000.0,
-          "inflow_days": null,
-          "return_pct": 0.83,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": -18000000.0,
-          "inflow_days": null,
-          "return_pct": 2.07,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "影视院线",
-      "data_date": "2026-12-01",
-      "return_pct": 4.37,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 20000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": 521000000.0,
-          "inflow_days": null,
-          "return_pct": 9.27,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": -691000000.0,
-          "inflow_days": null,
-          "return_pct": 8.68,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": -911000000.0,
-          "inflow_days": null,
-          "return_pct": 19.49,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "环保设备",
-      "data_date": "2026-12-01",
-      "return_pct": -1.8,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": 18000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": -35000000.0,
-          "inflow_days": null,
-          "return_pct": -0.47,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": -92000000.0,
-          "inflow_days": null,
-          "return_pct": -2.47,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": -139000000.0,
-          "inflow_days": null,
-          "return_pct": 1.32,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "橡胶制品",
-      "data_date": "2026-12-01",
-      "return_pct": -2.09,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": -6000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": 9000000.0,
-          "inflow_days": null,
-          "return_pct": -1.72,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": -72000000.0,
-          "inflow_days": null,
-          "return_pct": -3.77,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": -49000000.0,
-          "inflow_days": null,
-          "return_pct": -1.65,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "机场航运",
-      "data_date": "2026-12-01",
-      "return_pct": -0.74,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": -22000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": 582000000.0,
-          "inflow_days": null,
-          "return_pct": -1.08,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": -112000000.00000001,
-          "inflow_days": null,
-          "return_pct": -2.88,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": 107000000.0,
-          "inflow_days": null,
-          "return_pct": 5.35,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "黑色家电",
-      "data_date": "2026-12-01",
-      "return_pct": 0.65,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": -54000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": 120000000.0,
-          "inflow_days": null,
-          "return_pct": 3.86,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": 4000000.0,
-          "inflow_days": null,
-          "return_pct": 3.23,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": -119000000.0,
-          "inflow_days": null,
-          "return_pct": 8.07,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "多元金融",
-      "data_date": "2026-12-01",
-      "return_pct": -1.02,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": -63000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": -50000000.0,
-          "inflow_days": null,
-          "return_pct": -1.54,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": -131000000.0,
-          "inflow_days": null,
-          "return_pct": -3.3,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": -219000000.0,
-          "inflow_days": null,
-          "return_pct": -0.58,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "证券",
-      "data_date": "2026-12-01",
-      "return_pct": -0.9,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": -129000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": -1024000000.0,
-          "inflow_days": null,
-          "return_pct": -2.15,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": -797000000.0,
-          "inflow_days": null,
-          "return_pct": -3.68,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": -644000000.0,
-          "inflow_days": null,
-          "return_pct": 0.28,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "汽车服务及其他",
-      "data_date": "2026-12-01",
-      "return_pct": -2.01,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": -131000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": 191000000.0,
-          "inflow_days": null,
-          "return_pct": -0.45,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": -36000000.0,
-          "inflow_days": null,
-          "return_pct": -1.94,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": -93000000.0,
-          "inflow_days": null,
-          "return_pct": 2.53,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
-    },
-    {
-      "code": null,
-      "name": "物流",
-      "data_date": "2026-12-01",
-      "return_pct": -1.8,
-      "turnover_yuan": null,
-      "turnover_pct": null,
-      "day_net_yuan": -137000000.0,
-      "net_to_turnover_pct": null,
-      "turnover_vs_prev20": null,
-      "windows": {
-        "3": {
-          "net_yuan": -281000000.0,
-          "inflow_days": null,
-          "return_pct": -1.19,
-          "excess_pct_point": null,
-          "observed_flow_days": 3
-        },
-        "5": {
-          "net_yuan": -36000000.0,
-          "inflow_days": null,
-          "return_pct": -2.42,
-          "excess_pct_point": null,
-          "observed_flow_days": 5
-        },
-        "10": {
-          "net_yuan": 39000000.0,
-          "inflow_days": null,
-          "return_pct": -1.12,
-          "excess_pct_point": null,
-          "observed_flow_days": 10
-        }
-      }
+      },
+      "turnover_vs_prev20": 1.0182477146267765,
+      "net_to_turnover_pct": 0.0
     }
   ],
   "stocks": [
@@ -8416,139 +8016,139 @@
       "dataset": "price_BK0486",
       "status": "cached",
       "rows": 45,
-      "fetched_at": "2026-12-01T21:10:01.401926+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "flow_BK0486",
       "status": "cached",
       "rows": 35,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "price_BK0433",
       "status": "cached",
       "rows": 45,
-      "fetched_at": "2026-12-01T21:10:01.401926+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "flow_BK0433",
       "status": "cached",
       "rows": 35,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "price_BK0464",
       "status": "cached",
       "rows": 45,
-      "fetched_at": "2026-12-01T21:10:01.401926+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "flow_BK0464",
       "status": "cached",
       "rows": 35,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "price_BK1036",
       "status": "cached",
       "rows": 45,
-      "fetched_at": "2026-12-01T21:10:01.401926+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "flow_BK1036",
       "status": "cached",
       "rows": 35,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "price_601615",
       "status": "cached",
       "rows": 45,
-      "fetched_at": "2026-12-02T02:03:58.135774+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "flow_601615",
       "status": "cached",
       "rows": 35,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "price_002202",
       "status": "cached",
       "rows": 45,
-      "fetched_at": "2026-12-02T02:03:58.135774+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "flow_002202",
       "status": "cached",
       "rows": 35,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "price_601939",
       "status": "cached",
       "rows": 45,
-      "fetched_at": "2026-12-02T02:03:58.135774+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "flow_601939",
       "status": "cached",
       "rows": 35,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "price_601689",
       "status": "cached",
       "rows": 45,
-      "fetched_at": "2026-12-02T02:03:58.135774+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "flow_601689",
       "status": "cached",
       "rows": 35,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "price_600802",
       "status": "cached",
       "rows": 45,
-      "fetched_at": "2026-12-02T02:03:58.135774+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "flow_600802",
       "status": "cached",
       "rows": 35,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "etf_2026-11-25",
       "status": "cached",
       "rows": 938,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "etf_2026-11-26",
       "status": "cached",
       "rows": 938,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "etf_2026-11-27",
       "status": "cached",
       "rows": 938,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "etf_2026-11-30",
       "status": "cached",
       "rows": 938,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "etf_2026-12-01",
       "status": "cached",
       "rows": 939,
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00"
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00"
     },
     {
       "dataset": "limits_2026-11-26",
@@ -8571,9 +8171,9 @@
       "rows": 51
     },
     {
-      "dataset": "failed_2026-11-27",
+      "dataset": "failed_2026-11-30",
       "status": "ok",
-      "rows": 42
+      "rows": 34
     },
     {
       "dataset": "limits_2026-11-30",
@@ -8581,9 +8181,9 @@
       "rows": 226
     },
     {
-      "dataset": "failed_2026-11-30",
+      "dataset": "failed_2026-11-27",
       "status": "ok",
-      "rows": 34
+      "rows": 42
     },
     {
       "dataset": "limits_2026-11-27",
@@ -8591,14 +8191,14 @@
       "rows": 417
     },
     {
-      "dataset": "limits_2026-12-01",
-      "status": "ok",
-      "rows": 65
-    },
-    {
       "dataset": "failed_2026-12-01",
       "status": "ok",
       "rows": 38
+    },
+    {
+      "dataset": "limits_2026-12-01",
+      "status": "ok",
+      "rows": 65
     },
     {
       "dataset": "lhb_2026-12-01",
@@ -8614,31 +8214,31 @@
       "dataset": "baostock_price_601615",
       "status": "ok",
       "rows": 1,
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00"
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00"
     },
     {
       "dataset": "baostock_price_002202",
       "status": "ok",
       "rows": 1,
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00"
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00"
     },
     {
       "dataset": "baostock_price_601939",
       "status": "ok",
       "rows": 1,
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00"
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00"
     },
     {
       "dataset": "baostock_price_601689",
       "status": "ok",
       "rows": 1,
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00"
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00"
     },
     {
       "dataset": "baostock_price_600802",
       "status": "ok",
       "rows": 1,
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00"
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00"
     }
   ],
   "datasets": {
@@ -16577,7 +16177,7 @@
       ]
     },
     "unlocks": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
@@ -19465,7 +19065,7 @@
       ]
     },
     "flow_BK0486": {
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00",
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00",
       "rows": [
         {
           "date": "2026-10-14",
@@ -19645,7 +19245,7 @@
       ]
     },
     "price_BK0486": {
-      "fetched_at": "2026-12-01T21:10:01.401926+08:00",
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00",
       "rows": [
         {
           "date": "2026-09-22",
@@ -20873,7 +20473,7 @@
       "refresh_source": "BaoStock未复权日线备用源"
     },
     "price_BK0433": {
-      "fetched_at": "2026-12-01T21:10:01.401926+08:00",
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00",
       "rows": [
         {
           "date": "2026-09-22",
@@ -21463,7 +21063,7 @@
       ]
     },
     "flow_BK0433": {
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00",
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00",
       "rows": [
         {
           "date": "2026-10-14",
@@ -21643,7 +21243,7 @@
       ]
     },
     "price_BK0464": {
-      "fetched_at": "2026-12-01T21:10:01.401926+08:00",
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00",
       "rows": [
         {
           "date": "2026-09-22",
@@ -22233,7 +21833,7 @@
       ]
     },
     "price_BK1036": {
-      "fetched_at": "2026-12-01T21:10:01.401926+08:00",
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00",
       "rows": [
         {
           "date": "2026-09-22",
@@ -22823,7 +22423,7 @@
       ]
     },
     "flow_BK0464": {
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00",
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00",
       "rows": [
         {
           "date": "2026-10-14",
@@ -23003,7 +22603,7 @@
       ]
     },
     "flow_BK1036": {
-      "fetched_at": "2026-12-02T02:05:40.330214+08:00",
+      "fetched_at": "2026-12-02T03:49:46.675136+08:00",
       "rows": [
         {
           "date": "2026-10-14",
@@ -63694,7 +63294,7 @@
       ]
     },
     "price_BK1027": {
-      "fetched_at": "2026-09-15T15:19:14.358026+08:00",
+      "fetched_at": "2026-12-02T03:50:28.752275+08:00",
       "rows": [
         {
           "date": "2026-09-15",
@@ -63702,14 +63302,26 @@
           "return_pct": 0.74,
           "turnover_yuan": 26037242765.0,
           "turnover_pct": 2.54
+        },
+        {
+          "date": "2026-12-01",
+          "close": 2979.95,
+          "return_pct": 3.12,
+          "turnover_yuan": 30988133519.0,
+          "turnover_pct": 4.44
         }
       ]
     },
     "flow_BK1027": {
-      "fetched_at": "2026-09-15T15:19:14.358026+08:00",
+      "fetched_at": "2026-12-02T03:50:28.752275+08:00",
       "rows": [
         {
           "date": "2026-09-15",
+          "net_yuan": 0.0,
+          "net_ratio_pct": 0.0
+        },
+        {
+          "date": "2026-12-01",
           "net_yuan": 0.0,
           "net_ratio_pct": 0.0
         }
@@ -63832,7 +63444,7 @@
       ]
     },
     "price_BK0471": {
-      "fetched_at": "2026-09-15T15:19:25.886456+08:00",
+      "fetched_at": "2026-12-02T03:50:39.092984+08:00",
       "rows": [
         {
           "date": "2026-09-15",
@@ -63840,14 +63452,26 @@
           "return_pct": -0.8,
           "turnover_yuan": 3110287638.0,
           "turnover_pct": 1.2
+        },
+        {
+          "date": "2026-12-01",
+          "close": 14206.0,
+          "return_pct": 0.38,
+          "turnover_yuan": 3283266407.0,
+          "turnover_pct": 1.47
         }
       ]
     },
     "flow_BK0471": {
-      "fetched_at": "2026-09-15T15:19:25.886456+08:00",
+      "fetched_at": "2026-12-02T03:50:39.092984+08:00",
       "rows": [
         {
           "date": "2026-09-15",
+          "net_yuan": 0.0,
+          "net_ratio_pct": 0.0
+        },
+        {
+          "date": "2026-12-01",
           "net_yuan": 0.0,
           "net_ratio_pct": 0.0
         }
@@ -75500,7 +75124,7 @@
       ]
     },
     "price_601689": {
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00",
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00",
       "rows": [
         {
           "date": "2026-09-22",
@@ -76091,7 +75715,7 @@
       "refresh_source": "BaoStock未复权日线备用源"
     },
     "flow_601689": {
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00",
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00",
       "rows": [
         {
           "date": "2026-10-14",
@@ -76269,7 +75893,7 @@
           "net_ratio_pct": -11.38
         }
       ],
-      "validated_at": "2026-12-02T02:06:20.461470+08:00",
+      "validated_at": "2026-12-02T03:50:55.725450+08:00",
       "validation": "same-session row + complete 3/5/10 flow windows; values unchanged"
     },
     "price_600547": {
@@ -89598,7 +89222,7 @@
       ]
     },
     "price_BK1287": {
-      "fetched_at": "2026-09-22T18:09:56.444631+08:00",
+      "fetched_at": "2026-12-02T03:50:37.064912+08:00",
       "rows": [
         {
           "date": "2026-09-22",
@@ -89606,14 +89230,26 @@
           "return_pct": 0.51,
           "turnover_yuan": 32475497513.0,
           "turnover_pct": 1.51
+        },
+        {
+          "date": "2026-12-01",
+          "close": 2522.91,
+          "return_pct": 0.13,
+          "turnover_yuan": 23002496675.0,
+          "turnover_pct": 1.46
         }
       ]
     },
     "flow_BK1287": {
-      "fetched_at": "2026-09-22T18:09:56.444631+08:00",
+      "fetched_at": "2026-12-02T03:50:37.064912+08:00",
       "rows": [
         {
           "date": "2026-09-22",
+          "net_yuan": 0.0,
+          "net_ratio_pct": 0.0
+        },
+        {
+          "date": "2026-12-01",
           "net_yuan": 0.0,
           "net_ratio_pct": 0.0
         }
@@ -96744,7 +96380,7 @@
       "refresh_source": "BaoStock未复权日线备用源"
     },
     "flow_600802": {
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00",
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00",
       "rows": [
         {
           "date": "2026-10-14",
@@ -96922,11 +96558,11 @@
           "net_ratio_pct": -4.69
         }
       ],
-      "validated_at": "2026-12-02T02:06:20.461470+08:00",
+      "validated_at": "2026-12-02T03:50:55.725450+08:00",
       "validation": "same-session row + complete 3/5/10 flow windows; values unchanged"
     },
     "price_600802": {
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00",
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00",
       "rows": [
         {
           "date": "2026-09-22",
@@ -97517,7 +97153,7 @@
       "refresh_source": "BaoStock未复权日线备用源"
     },
     "price_601615": {
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00",
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00",
       "rows": [
         {
           "date": "2026-09-22",
@@ -98108,7 +97744,7 @@
       "refresh_source": "BaoStock未复权日线备用源"
     },
     "price_002202": {
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00",
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00",
       "rows": [
         {
           "date": "2026-09-22",
@@ -98699,7 +98335,7 @@
       "refresh_source": "BaoStock未复权日线备用源"
     },
     "flow_002202": {
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00",
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00",
       "rows": [
         {
           "date": "2026-10-14",
@@ -98877,11 +98513,11 @@
           "net_ratio_pct": -11.91
         }
       ],
-      "validated_at": "2026-12-02T02:06:20.461470+08:00",
+      "validated_at": "2026-12-02T03:50:55.725450+08:00",
       "validation": "same-session row + complete 3/5/10 flow windows; values unchanged"
     },
     "flow_601615": {
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00",
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00",
       "rows": [
         {
           "date": "2026-10-14",
@@ -99059,7 +98695,7 @@
           "net_ratio_pct": -3.87
         }
       ],
-      "validated_at": "2026-12-02T02:06:20.461470+08:00",
+      "validated_at": "2026-12-02T03:50:55.725450+08:00",
       "validation": "same-session row + complete 3/5/10 flow windows; values unchanged"
     },
     "price_600740": {
@@ -102514,7 +102150,7 @@
       ]
     },
     "flow_601939": {
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00",
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00",
       "rows": [
         {
           "date": "2026-10-14",
@@ -102692,11 +102328,11 @@
           "net_ratio_pct": 2.77
         }
       ],
-      "validated_at": "2026-12-02T02:06:20.461470+08:00",
+      "validated_at": "2026-12-02T03:50:55.725450+08:00",
       "validation": "same-session row + complete 3/5/10 flow windows; values unchanged"
     },
     "price_601939": {
-      "fetched_at": "2026-12-02T02:06:20.461470+08:00",
+      "fetched_at": "2026-12-02T03:50:55.725450+08:00",
       "rows": [
         {
           "date": "2026-09-22",
@@ -123708,7 +123344,7 @@
       ]
     },
     "price_BK1202": {
-      "fetched_at": "2026-11-18T17:07:39.205188+08:00",
+      "fetched_at": "2026-12-02T03:50:30.874879+08:00",
       "rows": [
         {
           "date": "2026-10-16",
@@ -123737,11 +123373,18 @@
           "return_pct": 0.02,
           "turnover_yuan": 9870568621.0,
           "turnover_pct": 1.56
+        },
+        {
+          "date": "2026-12-01",
+          "close": 1669.13,
+          "return_pct": 0.94,
+          "turnover_yuan": 16248969999.0,
+          "turnover_pct": 2.38
         }
       ]
     },
     "flow_BK1202": {
-      "fetched_at": "2026-11-18T17:07:39.205188+08:00",
+      "fetched_at": "2026-12-02T03:50:30.874879+08:00",
       "rows": [
         {
           "date": "2026-10-16",
@@ -123760,6 +123403,11 @@
         },
         {
           "date": "2026-11-18",
+          "net_yuan": 0.0,
+          "net_ratio_pct": 0.0
+        },
+        {
+          "date": "2026-12-01",
           "net_yuan": 0.0,
           "net_ratio_pct": 0.0
         }
@@ -162795,7 +162443,7 @@
       ]
     },
     "price_BK1015": {
-      "fetched_at": "2026-11-24T19:35:14.414025+08:00",
+      "fetched_at": "2026-12-02T03:50:40.838301+08:00",
       "rows": [
         {
           "date": "2026-11-05",
@@ -162810,11 +162458,18 @@
           "return_pct": 2.65,
           "turnover_yuan": 8767162802.0,
           "turnover_pct": 3.6
+        },
+        {
+          "date": "2026-12-01",
+          "close": 571.1,
+          "return_pct": 0.89,
+          "turnover_yuan": 10460341845.0,
+          "turnover_pct": 4.06
         }
       ]
     },
     "flow_BK1015": {
-      "fetched_at": "2026-11-24T19:35:14.414025+08:00",
+      "fetched_at": "2026-12-02T03:50:40.838301+08:00",
       "rows": [
         {
           "date": "2026-11-05",
@@ -162823,6 +162478,11 @@
         },
         {
           "date": "2026-11-24",
+          "net_yuan": 0.0,
+          "net_ratio_pct": 0.0
+        },
+        {
+          "date": "2026-12-01",
           "net_yuan": 0.0,
           "net_ratio_pct": 0.0
         }
@@ -164562,7 +164222,7 @@
       ]
     },
     "price_BK0428": {
-      "fetched_at": "2026-11-27T19:20:08.752442+08:00",
+      "fetched_at": "2026-12-02T03:50:42.998812+08:00",
       "rows": [
         {
           "date": "2026-11-06",
@@ -164591,11 +164251,18 @@
           "return_pct": 3.89,
           "turnover_yuan": 30570130779.0,
           "turnover_pct": 1.18
+        },
+        {
+          "date": "2026-12-01",
+          "close": 17091.61,
+          "return_pct": 0.23,
+          "turnover_yuan": 26664253798.0,
+          "turnover_pct": 1.0
         }
       ]
     },
     "flow_BK0428": {
-      "fetched_at": "2026-11-27T19:20:08.752442+08:00",
+      "fetched_at": "2026-12-02T03:50:42.998812+08:00",
       "rows": [
         {
           "date": "2026-11-06",
@@ -164614,6 +164281,11 @@
         },
         {
           "date": "2026-11-27",
+          "net_yuan": 0.0,
+          "net_ratio_pct": 0.0
+        },
+        {
+          "date": "2026-12-01",
           "net_yuan": 0.0,
           "net_ratio_pct": 0.0
         }
@@ -167289,7 +166961,7 @@
       ]
     },
     "price_BK1288": {
-      "fetched_at": "2026-11-27T18:09:20.556306+08:00",
+      "fetched_at": "2026-12-02T03:50:32.780090+08:00",
       "rows": [
         {
           "date": "2026-11-09",
@@ -167311,11 +166983,18 @@
           "return_pct": 9.79,
           "turnover_yuan": 7261500083.0,
           "turnover_pct": 2.68
+        },
+        {
+          "date": "2026-12-01",
+          "close": 4598.9,
+          "return_pct": 3.7,
+          "turnover_yuan": 12918943642.0,
+          "turnover_pct": 4.19
         }
       ]
     },
     "flow_BK1288": {
-      "fetched_at": "2026-11-27T18:09:20.556306+08:00",
+      "fetched_at": "2026-12-02T03:50:32.780090+08:00",
       "rows": [
         {
           "date": "2026-11-09",
@@ -167329,6 +167008,11 @@
         },
         {
           "date": "2026-11-27",
+          "net_yuan": 0.0,
+          "net_ratio_pct": 0.0
+        },
+        {
+          "date": "2026-12-01",
           "net_yuan": 0.0,
           "net_ratio_pct": 0.0
         }
@@ -192636,28 +192320,10 @@
       ]
     },
     "limits_2026-11-25": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
-          "代码": "002548",
-          "名称": "金新农",
-          "涨跌幅": 10.1098899841,
-          "最新价": 5.01,
-          "成交额": 875234384,
-          "流通市值": 4030402174.9199996,
-          "总市值": 4149150056.64,
-          "换手率": 22.5739650726,
-          "封板资金": 101571432,
-          "首次封板时间": "092500",
-          "最后封板时间": "095724",
-          "炸板次数": 2,
-          "涨停统计": "9/6",
-          "连板数": 4,
-          "所属行业": "饲料"
-        },
-        {
-          "序号": 2,
           "代码": "002122",
           "名称": "汇洲智能",
           "涨跌幅": 10.1226997375,
@@ -192673,6 +192339,24 @@
           "涨停统计": "3/3",
           "连板数": 3,
           "所属行业": "通用设备"
+        },
+        {
+          "序号": 2,
+          "代码": "002548",
+          "名称": "金新农",
+          "涨跌幅": 10.1098899841,
+          "最新价": 5.01,
+          "成交额": 875234384,
+          "流通市值": 4030402174.9199996,
+          "总市值": 4149150056.64,
+          "换手率": 22.5739650726,
+          "封板资金": 101571432,
+          "首次封板时间": "092500",
+          "最后封板时间": "095724",
+          "炸板次数": 2,
+          "涨停统计": "9/6",
+          "连板数": 4,
+          "所属行业": "饲料"
         },
         {
           "序号": 3,
@@ -192748,24 +192432,6 @@
         },
         {
           "序号": 7,
-          "代码": "600814",
-          "名称": "杭州解百",
-          "涨跌幅": 10.0131750107,
-          "最新价": 8.35,
-          "成交额": 332224480,
-          "流通市值": 6137906293.3,
-          "总市值": 6137906243.2,
-          "换手率": 5.4409093857,
-          "封板资金": 245554612,
-          "首次封板时间": "093003",
-          "最后封板时间": "093003",
-          "炸板次数": 0,
-          "涨停统计": "3/3",
-          "连板数": 3,
-          "所属行业": "一般零售"
-        },
-        {
-          "序号": 8,
           "代码": "002145",
           "名称": "钛能化学",
           "涨跌幅": 10.0591716766,
@@ -192781,6 +192447,24 @@
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "化学原料"
+        },
+        {
+          "序号": 8,
+          "代码": "600814",
+          "名称": "杭州解百",
+          "涨跌幅": 10.0131750107,
+          "最新价": 8.35,
+          "成交额": 332224480,
+          "流通市值": 6137906293.3,
+          "总市值": 6137906243.2,
+          "换手率": 5.4409093857,
+          "封板资金": 245554612,
+          "首次封板时间": "093003",
+          "最后封板时间": "093003",
+          "炸板次数": 0,
+          "涨停统计": "3/3",
+          "连板数": 3,
+          "所属行业": "一般零售"
         },
         {
           "序号": 9,
@@ -192910,24 +192594,6 @@
         },
         {
           "序号": 16,
-          "代码": "600227",
-          "名称": "赤天化",
-          "涨跌幅": 9.863945961,
-          "最新价": 3.23,
-          "成交额": 856167360,
-          "流通市值": 4126647363.69,
-          "总市值": 5454590406.4,
-          "换手率": 21.3968143463,
-          "封板资金": 18810066,
-          "首次封板时间": "093324",
-          "最后封板时间": "150000",
-          "炸板次数": 6,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "农化制品"
-        },
-        {
-          "序号": 17,
           "代码": "301211",
           "名称": "亨迪药业",
           "涨跌幅": 19.9784011841,
@@ -192943,6 +192609,24 @@
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "化学制药"
+        },
+        {
+          "序号": 17,
+          "代码": "600227",
+          "名称": "赤天化",
+          "涨跌幅": 9.863945961,
+          "最新价": 3.23,
+          "成交额": 856167360,
+          "流通市值": 4126647363.69,
+          "总市值": 5454590406.4,
+          "换手率": 21.3968143463,
+          "封板资金": 18810066,
+          "首次封板时间": "093324",
+          "最后封板时间": "150000",
+          "炸板次数": 6,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "农化制品"
         },
         {
           "序号": 18,
@@ -193018,96 +192702,6 @@
         },
         {
           "序号": 22,
-          "代码": "002480",
-          "名称": "新筑股份",
-          "涨跌幅": 9.9365749359,
-          "最新价": 5.2,
-          "成交额": 55265729,
-          "流通市值": 3990934849.2000003,
-          "总市值": 3999677094.4,
-          "换手率": 1.406239152,
-          "封板资金": 13288033,
-          "首次封板时间": "093712",
-          "最后封板时间": "093712",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "电力"
-        },
-        {
-          "序号": 23,
-          "代码": "002900",
-          "名称": "哈三联",
-          "涨跌幅": 10.0,
-          "最新价": 9.68,
-          "成交额": 79763742,
-          "流通市值": 1916090176.0,
-          "总市值": 3062311985.92,
-          "换手率": 4.2637481689,
-          "封板资金": 24443936,
-          "首次封板时间": "093833",
-          "最后封板时间": "093833",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "化学制药"
-        },
-        {
-          "序号": 24,
-          "代码": "002864",
-          "名称": "盘龙药业",
-          "涨跌幅": 10.0277004242,
-          "最新价": 19.86,
-          "成交额": 110140265,
-          "流通市值": 1958131018.08,
-          "总市值": 2714880430.08,
-          "换手率": 5.7625756264,
-          "封板资金": 18224767,
-          "首次封板时间": "093857",
-          "最后封板时间": "093857",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "中药Ⅱ"
-        },
-        {
-          "序号": 25,
-          "代码": "301089",
-          "名称": "拓新药业",
-          "涨跌幅": 20.0224971771,
-          "最新价": 21.34,
-          "成交额": 144827149,
-          "流通市值": 1913116339.42,
-          "总市值": 2700459630.0,
-          "换手率": 7.8774333,
-          "封板资金": 31400422,
-          "首次封板时间": "093906",
-          "最后封板时间": "093906",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "化学制药"
-        },
-        {
-          "序号": 26,
-          "代码": "002038",
-          "名称": "双鹭药业",
-          "涨跌幅": 10.1123590469,
-          "最新价": 4.9,
-          "成交额": 283267104,
-          "流通市值": 4175754451.4,
-          "总市值": 5034015000.0,
-          "换手率": 6.8639407158,
-          "封板资金": 5090120,
-          "首次封板时间": "094015",
-          "最后封板时间": "142015",
-          "炸板次数": 7,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "化学制药"
-        },
-        {
-          "序号": 27,
           "代码": "600280",
           "名称": "中央商场",
           "涨跌幅": 10.15625,
@@ -193125,7 +192719,7 @@
           "所属行业": "一般零售"
         },
         {
-          "序号": 28,
+          "序号": 23,
           "代码": "002275",
           "名称": "桂林三金",
           "涨跌幅": 10.0318470001,
@@ -193143,7 +192737,7 @@
           "所属行业": "中药Ⅱ"
         },
         {
-          "序号": 29,
+          "序号": 24,
           "代码": "002242",
           "名称": "九阳股份",
           "涨跌幅": 10.0142650604,
@@ -193161,7 +192755,25 @@
           "所属行业": "小家电"
         },
         {
-          "序号": 30,
+          "序号": 25,
+          "代码": "002242",
+          "名称": "九阳股份",
+          "涨跌幅": 10.0142650604,
+          "最新价": 38.56,
+          "成交额": 4108991152,
+          "流通市值": 29373682500.0,
+          "总市值": 29421935828.480003,
+          "换手率": 14.1797246933,
+          "封板资金": 274275506,
+          "首次封板时间": "094521",
+          "最后封板时间": "144515",
+          "炸板次数": 7,
+          "涨停统计": "7/5",
+          "连板数": 3,
+          "所属行业": "小家电"
+        },
+        {
+          "序号": 26,
           "代码": "600103",
           "名称": "青山纸业",
           "涨跌幅": 9.8837213516,
@@ -193179,7 +192791,7 @@
           "所属行业": "造纸"
         },
         {
-          "序号": 31,
+          "序号": 27,
           "代码": "002197",
           "名称": "证通电子",
           "涨跌幅": 9.9485416412,
@@ -193197,7 +192809,7 @@
           "所属行业": "计算机设"
         },
         {
-          "序号": 32,
+          "序号": 28,
           "代码": "603324",
           "名称": "盛剑科技",
           "涨跌幅": 9.9863672256,
@@ -193215,7 +192827,7 @@
           "所属行业": "环保设备"
         },
         {
-          "序号": 33,
+          "序号": 29,
           "代码": "300086",
           "名称": "康芝药业",
           "涨跌幅": 20.0495052338,
@@ -193233,7 +192845,7 @@
           "所属行业": "化学制药"
         },
         {
-          "序号": 34,
+          "序号": 30,
           "代码": "603887",
           "名称": "城地香江",
           "涨跌幅": 9.9870300293,
@@ -193251,7 +192863,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 35,
+          "序号": 31,
           "代码": "603708",
           "名称": "家家悦",
           "涨跌幅": 10.0,
@@ -193269,7 +192881,7 @@
           "所属行业": "一般零售"
         },
         {
-          "序号": 36,
+          "序号": 32,
           "代码": "601086",
           "名称": "国芳集团",
           "涨跌幅": 10.0307064056,
@@ -193287,7 +192899,7 @@
           "所属行业": "一般零售"
         },
         {
-          "序号": 37,
+          "序号": 33,
           "代码": "301066",
           "名称": "万事利",
           "涨跌幅": 19.9623336792,
@@ -193305,7 +192917,7 @@
           "所属行业": "纺织制造"
         },
         {
-          "序号": 38,
+          "序号": 34,
           "代码": "002642",
           "名称": "荣联科技",
           "涨跌幅": 10.0515460968,
@@ -193323,7 +192935,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 39,
+          "序号": 35,
           "代码": "600829",
           "名称": "人民同泰",
           "涨跌幅": 9.9606809616,
@@ -193341,7 +192953,7 @@
           "所属行业": "医药商业"
         },
         {
-          "序号": 40,
+          "序号": 36,
           "代码": "002069",
           "名称": "獐子岛",
           "涨跌幅": 9.9378881454,
@@ -193359,7 +192971,7 @@
           "所属行业": "渔业"
         },
         {
-          "序号": 41,
+          "序号": 37,
           "代码": "300703",
           "名称": "创源股份",
           "涨跌幅": 20.0269737244,
@@ -193377,7 +192989,25 @@
           "所属行业": "文娱用品"
         },
         {
-          "序号": 42,
+          "序号": 38,
+          "代码": "300703",
+          "名称": "创源股份",
+          "涨跌幅": 20.0269737244,
+          "最新价": 17.8,
+          "成交额": 695396048,
+          "流通市值": 3019976177.4,
+          "总市值": 3210974752.0,
+          "换手率": 24.3637142181,
+          "封板资金": 67635995,
+          "首次封板时间": "101503",
+          "最后封板时间": "101757",
+          "炸板次数": 1,
+          "涨停统计": "3/3",
+          "连板数": 3,
+          "所属行业": "文娱用品"
+        },
+        {
+          "序号": 39,
           "代码": "000756",
           "名称": "新华制药",
           "涨跌幅": 10.0452489853,
@@ -193395,7 +193025,7 @@
           "所属行业": "化学制药"
         },
         {
-          "序号": 43,
+          "序号": 40,
           "代码": "603122",
           "名称": "合富中国",
           "涨跌幅": 10.0327157974,
@@ -193413,7 +193043,7 @@
           "所属行业": "医疗服务"
         },
         {
-          "序号": 44,
+          "序号": 41,
           "代码": "002820",
           "名称": "桂发祥",
           "涨跌幅": 10.0621118546,
@@ -193431,7 +193061,7 @@
           "所属行业": "休闲食品"
         },
         {
-          "序号": 45,
+          "序号": 42,
           "代码": "002144",
           "名称": "宏达高科",
           "涨跌幅": 10.0606060028,
@@ -193449,7 +193079,7 @@
           "所属行业": "纺织制造"
         },
         {
-          "序号": 46,
+          "序号": 43,
           "代码": "600088",
           "名称": "中视传媒",
           "涨跌幅": 10.0087032318,
@@ -193467,7 +193097,7 @@
           "所属行业": "影视院线"
         },
         {
-          "序号": 47,
+          "序号": 44,
           "代码": "600229",
           "名称": "城市传媒",
           "涨跌幅": 9.9593496323,
@@ -193485,7 +193115,7 @@
           "所属行业": "出版"
         },
         {
-          "序号": 48,
+          "序号": 45,
           "代码": "600722",
           "名称": "金牛化工",
           "涨跌幅": 10.041841507,
@@ -193503,7 +193133,25 @@
           "所属行业": "化学原料"
         },
         {
-          "序号": 49,
+          "序号": 46,
+          "代码": "600722",
+          "名称": "金牛化工",
+          "涨跌幅": 10.041841507,
+          "最新价": 13.15,
+          "成交额": 1913252752,
+          "流通市值": 8946203739.4,
+          "总市值": 8946203792.0,
+          "换手率": 22.0350666046,
+          "封板资金": 55949791,
+          "首次封板时间": "133626",
+          "最后封板时间": "133626",
+          "炸板次数": 0,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "化学原料"
+        },
+        {
+          "序号": 47,
           "代码": "605577",
           "名称": "龙版传媒",
           "涨跌幅": 9.9945087433,
@@ -193521,7 +193169,7 @@
           "所属行业": "出版"
         },
         {
-          "序号": 50,
+          "序号": 48,
           "代码": "603360",
           "名称": "百傲化学",
           "涨跌幅": 10.0,
@@ -193537,6 +193185,42 @@
           "涨停统计": "2/2",
           "连板数": 2,
           "所属行业": "农化制品"
+        },
+        {
+          "序号": 49,
+          "代码": "603360",
+          "名称": "百傲化学",
+          "涨跌幅": 10.0,
+          "最新价": 10.56,
+          "成交额": 580717728,
+          "流通市值": 7457721786.240001,
+          "总市值": 7457721722.88,
+          "换手率": 8.210606575,
+          "封板资金": 3010656,
+          "首次封板时间": "145016",
+          "最后封板时间": "145016",
+          "炸板次数": 0,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "农化制品"
+        },
+        {
+          "序号": 50,
+          "代码": "002579",
+          "名称": "中京电子",
+          "涨跌幅": 10.0,
+          "最新价": 17.82,
+          "成交额": 4187107920,
+          "流通市值": 10396869739.74,
+          "总市值": 11754607170.24,
+          "换手率": 42.4883842468,
+          "封板资金": 107285381,
+          "首次封板时间": "145448",
+          "最后封板时间": "145448",
+          "炸板次数": 0,
+          "涨停统计": "5/5",
+          "连板数": 5,
+          "所属行业": "元件"
         },
         {
           "序号": 51,
@@ -193559,7 +193243,7 @@
       ]
     },
     "failed_2026-11-25": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
@@ -194865,43 +194549,43 @@
       ]
     },
     "limits_2026-11-26": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
-          "代码": "002713",
-          "名称": "东易日盛",
-          "涨跌幅": 9.9855279922,
-          "最新价": 7.6,
-          "成交额": 282541072,
-          "流通市值": 3983282048.3999996,
-          "总市值": 7230679398.4,
-          "换手率": 7.1886315346,
-          "封板资金": 16337552,
-          "首次封板时间": "092500",
-          "最后封板时间": "101006",
-          "炸板次数": 3,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "装修装饰"
-        },
-        {
-          "序号": 2,
-          "代码": "603703",
-          "名称": "盛洋科技",
-          "涨跌幅": 9.9476442337,
-          "最新价": 8.4,
-          "成交额": 76219080,
-          "流通市值": 3485849808.0,
-          "总市值": 3485849875.2000003,
-          "换手率": 2.1865279675,
-          "封板资金": 81933600,
+          "代码": "002651",
+          "名称": "利君股份",
+          "涨跌幅": 10.0,
+          "最新价": 8.69,
+          "成交额": 97311376,
+          "流通市值": 4913879040.29,
+          "总市值": 8980767400.0,
+          "换手率": 1.9803372622,
+          "封板资金": 115845633,
           "首次封板时间": "092500",
           "最后封板时间": "092500",
           "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "光学光电"
+          "涨停统计": "3/3",
+          "连板数": 3,
+          "所属行业": "航空装备"
+        },
+        {
+          "序号": 2,
+          "代码": "002872",
+          "名称": "天圣制药",
+          "涨跌幅": 10.0,
+          "最新价": 7.81,
+          "成交额": 26888002,
+          "流通市值": 1678510626.54,
+          "总市值": 2483580000.0,
+          "换手率": 1.6018965244,
+          "封板资金": 180906419,
+          "首次封板时间": "092500",
+          "最后封板时间": "092500",
+          "炸板次数": 0,
+          "涨停统计": "3/3",
+          "连板数": 3,
+          "所属行业": "化学制药"
         },
         {
           "序号": 3,
@@ -194923,24 +194607,42 @@
         },
         {
           "序号": 4,
-          "代码": "002651",
-          "名称": "利君股份",
-          "涨跌幅": 10.0,
-          "最新价": 8.69,
-          "成交额": 97311376,
-          "流通市值": 4913879040.29,
-          "总市值": 8980767400.0,
-          "换手率": 1.9803372622,
-          "封板资金": 115845633,
+          "代码": "002565",
+          "名称": "顺灏股份",
+          "涨跌幅": 10.0522193909,
+          "最新价": 8.43,
+          "成交额": 211658164,
+          "流通市值": 8935422099.96,
+          "总市值": 8935706663.039999,
+          "换手率": 2.3687539101,
+          "封板资金": 211442946,
           "首次封板时间": "092500",
           "最后封板时间": "092500",
           "炸板次数": 0,
-          "涨停统计": "3/3",
-          "连板数": 3,
-          "所属行业": "航空装备"
+          "涨停统计": "4/2",
+          "连板数": 1,
+          "所属行业": "包装印刷"
         },
         {
           "序号": 5,
+          "代码": "002713",
+          "名称": "东易日盛",
+          "涨跌幅": 9.9855279922,
+          "最新价": 7.6,
+          "成交额": 282541072,
+          "流通市值": 3983282048.3999996,
+          "总市值": 7230679398.4,
+          "换手率": 7.1886315346,
+          "封板资金": 16337552,
+          "首次封板时间": "092500",
+          "最后封板时间": "101006",
+          "炸板次数": 3,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "装修装饰"
+        },
+        {
+          "序号": 6,
           "代码": "600185",
           "名称": "珠免集团",
           "涨跌幅": 10.0467290878,
@@ -194958,40 +194660,22 @@
           "所属行业": "旅游零售"
         },
         {
-          "序号": 6,
-          "代码": "002872",
-          "名称": "天圣制药",
-          "涨跌幅": 10.0,
-          "最新价": 7.81,
-          "成交额": 26888002,
-          "流通市值": 1678510626.54,
-          "总市值": 2483580000.0,
-          "换手率": 1.6018965244,
-          "封板资金": 180906419,
-          "首次封板时间": "092500",
-          "最后封板时间": "092500",
-          "炸板次数": 0,
-          "涨停统计": "3/3",
-          "连板数": 3,
-          "所属行业": "化学制药"
-        },
-        {
           "序号": 7,
-          "代码": "002565",
-          "名称": "顺灏股份",
-          "涨跌幅": 10.0522193909,
-          "最新价": 8.43,
-          "成交额": 211658164,
-          "流通市值": 8935422099.96,
-          "总市值": 8935706663.039999,
-          "换手率": 2.3687539101,
-          "封板资金": 211442946,
+          "代码": "603703",
+          "名称": "盛洋科技",
+          "涨跌幅": 9.9476442337,
+          "最新价": 8.4,
+          "成交额": 76219080,
+          "流通市值": 3485849808.0,
+          "总市值": 3485849875.2000003,
+          "换手率": 2.1865279675,
+          "封板资金": 81933600,
           "首次封板时间": "092500",
           "最后封板时间": "092500",
           "炸板次数": 0,
-          "涨停统计": "4/2",
+          "涨停统计": "1/1",
           "连板数": 1,
-          "所属行业": "包装印刷"
+          "所属行业": "光学光电"
         },
         {
           "序号": 8,
@@ -196040,25 +195724,25 @@
       ]
     },
     "failed_2026-11-26": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
-          "代码": "603131",
-          "名称": "上海沪工",
-          "涨跌幅": 2.3773005009,
-          "最新价": 13.35,
-          "涨停价": 14.34,
-          "成交额": 566601216,
-          "流通市值": 4497711387.0,
-          "总市值": 4497711333.599999,
-          "换手率": 12.4115934372,
+          "代码": "002148",
+          "名称": "北纬科技",
+          "涨跌幅": 10.029211998,
+          "最新价": 11.3,
+          "涨停价": 11.3,
+          "成交额": 2503413984,
+          "流通市值": 5096600704.3,
+          "总市值": 6313890006.400001,
+          "换手率": 54.3223457336,
           "涨速": 0.0,
           "首次封板时间": "092500",
-          "炸板次数": 1,
-          "涨停统计": "0/0",
-          "振幅": 10.0460119247,
-          "所属行业": "通用设备"
+          "炸板次数": 2,
+          "涨停统计": "12/6",
+          "振幅": 20.058423996,
+          "所属行业": "通信服务"
         },
         {
           "序号": 2,
@@ -196080,21 +195764,21 @@
         },
         {
           "序号": 3,
-          "代码": "002148",
-          "名称": "北纬科技",
-          "涨跌幅": 10.029211998,
-          "最新价": 11.3,
-          "涨停价": 11.3,
-          "成交额": 2503413984,
-          "流通市值": 5096600704.3,
-          "总市值": 6313890006.400001,
-          "换手率": 54.3223457336,
+          "代码": "603131",
+          "名称": "上海沪工",
+          "涨跌幅": 2.3773005009,
+          "最新价": 13.35,
+          "涨停价": 14.34,
+          "成交额": 566601216,
+          "流通市值": 4497711387.0,
+          "总市值": 4497711333.599999,
+          "换手率": 12.4115934372,
           "涨速": 0.0,
           "首次封板时间": "092500",
-          "炸板次数": 2,
-          "涨停统计": "12/6",
-          "振幅": 20.058423996,
-          "所属行业": "通信服务"
+          "炸板次数": 1,
+          "涨停统计": "0/0",
+          "振幅": 10.0460119247,
+          "所属行业": "通用设备"
         },
         {
           "序号": 4,
@@ -197400,64 +197084,10 @@
       ]
     },
     "limits_2026-11-27": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
-          "代码": "000158",
-          "名称": "常山北明",
-          "涨跌幅": 10.0144100189,
-          "最新价": 15.27,
-          "成交额": 367498032,
-          "流通市值": 24289128459.149998,
-          "总市值": 24410877314.399998,
-          "换手率": 1.513014555,
-          "封板资金": 424882115,
-          "首次封板时间": "092500",
-          "最后封板时间": "092500",
-          "炸板次数": 0,
-          "涨停统计": "2/2",
-          "连板数": 2,
-          "所属行业": "IT服务Ⅱ"
-        },
-        {
-          "序号": 2,
-          "代码": "603051",
-          "名称": "鹿山新材",
-          "涨跌幅": 10.00918293,
-          "最新价": 23.96,
-          "成交额": 115856759,
-          "流通市值": 3872724188.1600003,
-          "总市值": 3908664188.1600003,
-          "换手率": 2.9916088581,
-          "封板资金": 50523876,
-          "首次封板时间": "092500",
-          "最后封板时间": "092500",
-          "炸板次数": 0,
-          "涨停统计": "5/3",
-          "连板数": 2,
-          "所属行业": "化学制品"
-        },
-        {
-          "序号": 3,
-          "代码": "002197",
-          "名称": "证通电子",
-          "涨跌幅": 10.0709218979,
-          "最新价": 7.76,
-          "成交额": 96739264,
-          "流通市值": 4143840093.12,
-          "总市值": 4767456321.28,
-          "换手率": 2.3345317841,
-          "封板资金": 297397344,
-          "首次封板时间": "092500",
-          "最后封板时间": "092500",
-          "炸板次数": 0,
-          "涨停统计": "8/4",
-          "连板数": 3,
-          "所属行业": "计算机设"
-        },
-        {
-          "序号": 4,
           "代码": "002344",
           "名称": "海宁皮城",
           "涨跌幅": 10.1190481186,
@@ -197475,7 +197105,25 @@
           "所属行业": "一般零售"
         },
         {
-          "序号": 5,
+          "序号": 2,
+          "代码": "002197",
+          "名称": "证通电子",
+          "涨跌幅": 10.0709218979,
+          "最新价": 7.76,
+          "成交额": 96739264,
+          "流通市值": 4143840093.12,
+          "总市值": 4767456321.28,
+          "换手率": 2.3345317841,
+          "封板资金": 297397344,
+          "首次封板时间": "092500",
+          "最后封板时间": "092500",
+          "炸板次数": 0,
+          "涨停统计": "8/4",
+          "连板数": 3,
+          "所属行业": "计算机设"
+        },
+        {
+          "序号": 3,
           "代码": "002930",
           "名称": "宏川智慧",
           "涨跌幅": 10.0494232178,
@@ -197493,25 +197141,43 @@
           "所属行业": "物流"
         },
         {
-          "序号": 6,
-          "代码": "600825",
-          "名称": "新华传媒",
-          "涨跌幅": 9.9644126892,
-          "最新价": 12.36,
-          "成交额": 1061995680,
-          "流通市值": 12914813826.0,
-          "总市值": 12914813900.16,
-          "换手率": 8.2250032425,
-          "封板资金": 130942631,
-          "首次封板时间": "092501",
-          "最后封板时间": "094310",
-          "炸板次数": 2,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "出版"
+          "序号": 4,
+          "代码": "000158",
+          "名称": "常山北明",
+          "涨跌幅": 10.0144100189,
+          "最新价": 15.27,
+          "成交额": 367498032,
+          "流通市值": 24289128459.149998,
+          "总市值": 24410877314.399998,
+          "换手率": 1.513014555,
+          "封板资金": 424882115,
+          "首次封板时间": "092500",
+          "最后封板时间": "092500",
+          "炸板次数": 0,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 7,
+          "序号": 5,
+          "代码": "603051",
+          "名称": "鹿山新材",
+          "涨跌幅": 10.00918293,
+          "最新价": 23.96,
+          "成交额": 115856759,
+          "流通市值": 3872724188.1600003,
+          "总市值": 3908664188.1600003,
+          "换手率": 2.9916088581,
+          "封板资金": 50523876,
+          "首次封板时间": "092500",
+          "最后封板时间": "092500",
+          "炸板次数": 0,
+          "涨停统计": "5/3",
+          "连板数": 2,
+          "所属行业": "化学制品"
+        },
+        {
+          "序号": 6,
           "代码": "603213",
           "名称": "镇洋发展",
           "涨跌幅": 10.0,
@@ -197527,6 +197193,24 @@
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "化学原料"
+        },
+        {
+          "序号": 7,
+          "代码": "600825",
+          "名称": "新华传媒",
+          "涨跌幅": 9.9644126892,
+          "最新价": 12.36,
+          "成交额": 1061995680,
+          "流通市值": 12914813826.0,
+          "总市值": 12914813900.16,
+          "换手率": 8.2250032425,
+          "封板资金": 130942631,
+          "首次封板时间": "092501",
+          "最后封板时间": "094310",
+          "炸板次数": 2,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "出版"
         },
         {
           "序号": 8,
@@ -199222,24 +198906,6 @@
         },
         {
           "序号": 102,
-          "代码": "002025",
-          "名称": "航天电器",
-          "涨跌幅": 9.9920387268,
-          "最新价": 55.26,
-          "成交额": 594128480,
-          "流通市值": 25080927982.739998,
-          "总市值": 25089132821.76,
-          "换手率": 2.4530131817,
-          "封板资金": 45707866,
-          "首次封板时间": "130000",
-          "最后封板时间": "130000",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "军工电子"
-        },
-        {
-          "序号": 103,
           "代码": "002990",
           "名称": "盛视科技",
           "涨跌幅": 10.0069980621,
@@ -199257,25 +198923,25 @@
           "所属行业": "计算机设"
         },
         {
-          "序号": 104,
-          "代码": "603186",
-          "名称": "华正新材",
-          "涨跌幅": 10.0035133362,
-          "最新价": 125.25,
-          "成交额": 1812215888,
-          "流通市值": 19638012379.5,
-          "总市值": 19638012379.5,
-          "换手率": 9.6682004929,
-          "封板资金": 349140512,
-          "首次封板时间": "130001",
-          "最后封板时间": "130001",
+          "序号": 103,
+          "代码": "002025",
+          "名称": "航天电器",
+          "涨跌幅": 9.9920387268,
+          "最新价": 55.26,
+          "成交额": 594128480,
+          "流通市值": 25080927982.739998,
+          "总市值": 25089132821.76,
+          "换手率": 2.4530131817,
+          "封板资金": 45707866,
+          "首次封板时间": "130000",
+          "最后封板时间": "130000",
           "炸板次数": 0,
           "涨停统计": "1/1",
           "连板数": 1,
-          "所属行业": "元件"
+          "所属行业": "军工电子"
         },
         {
-          "序号": 105,
+          "序号": 104,
           "代码": "603236",
           "名称": "移远通信",
           "涨跌幅": 10.0051374435,
@@ -199293,79 +198959,25 @@
           "所属行业": "通信设备"
         },
         {
-          "序号": 106,
-          "代码": "603936",
-          "名称": "博敏电子",
-          "涨跌幅": 10.0087032318,
-          "最新价": 12.64,
-          "成交额": 709422720,
-          "流通市值": 7968230770.56,
-          "总市值": 8204725120.0,
-          "换手率": 9.2303609848,
-          "封板资金": 58737258,
-          "首次封板时间": "130002",
-          "最后封板时间": "130002",
+          "序号": 105,
+          "代码": "603186",
+          "名称": "华正新材",
+          "涨跌幅": 10.0035133362,
+          "最新价": 125.25,
+          "成交额": 1812215888,
+          "流通市值": 19638012379.5,
+          "总市值": 19638012379.5,
+          "换手率": 9.6682004929,
+          "封板资金": 349140512,
+          "首次封板时间": "130001",
+          "最后封板时间": "130001",
           "炸板次数": 0,
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "元件"
         },
         {
-          "序号": 107,
-          "代码": "603119",
-          "名称": "浙江荣泰",
-          "涨跌幅": 10.006228447,
-          "最新价": 52.99,
-          "成交额": 768322672,
-          "流通市值": 25056849704.32,
-          "总市值": 25056849704.32,
-          "换手率": 3.1829502583,
-          "封板资金": 58114662,
-          "首次封板时间": "130003",
-          "最后封板时间": "130357",
-          "炸板次数": 1,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "汽车零部"
-        },
-        {
-          "序号": 108,
-          "代码": "300843",
-          "名称": "胜蓝股份",
-          "涨跌幅": 20.0,
-          "最新价": 91.56,
-          "成交额": 669395840,
-          "流通市值": 15451464442.68,
-          "总市值": 15745222708.32,
-          "换手率": 4.6540260315,
-          "封板资金": 23594371,
-          "首次封板时间": "130003",
-          "最后封板时间": "130003",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "消费电子"
-        },
-        {
-          "序号": 109,
-          "代码": "002222",
-          "名称": "福晶科技",
-          "涨跌幅": 9.9907283783,
-          "最新价": 47.45,
-          "成交额": 1244614400,
-          "流通市值": 22213798829.300003,
-          "总市值": 22313362500.0,
-          "换手率": 5.7841010094,
-          "封板资金": 60109660,
-          "首次封板时间": "130021",
-          "最后封板时间": "130051",
-          "炸板次数": 1,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "光学光电"
-        },
-        {
-          "序号": 110,
+          "序号": 106,
           "代码": "002123",
           "名称": "梦网科技",
           "涨跌幅": 10.048623085,
@@ -199383,7 +198995,25 @@
           "所属行业": "通信服务"
         },
         {
-          "序号": 111,
+          "序号": 107,
+          "代码": "002222",
+          "名称": "福晶科技",
+          "涨跌幅": 9.9907283783,
+          "最新价": 47.45,
+          "成交额": 1244614400,
+          "流通市值": 22213798829.300003,
+          "总市值": 22313362500.0,
+          "换手率": 5.7841010094,
+          "封板资金": 60109660,
+          "首次封板时间": "130021",
+          "最后封板时间": "130051",
+          "炸板次数": 1,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "光学光电"
+        },
+        {
+          "序号": 108,
           "代码": "301236",
           "名称": "软通动力",
           "涨跌幅": 20.0133876801,
@@ -199401,7 +199031,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 112,
+          "序号": 109,
           "代码": "000026",
           "名称": "飞亚达",
           "涨跌幅": 10.0150976181,
@@ -199419,25 +199049,7 @@
           "所属行业": "饰品"
         },
         {
-          "序号": 113,
-          "代码": "002713",
-          "名称": "东易日盛",
-          "涨跌幅": 10.0,
-          "最新价": 8.36,
-          "成交额": 344095248,
-          "流通市值": 4381610253.24,
-          "总市值": 7953747338.24,
-          "换手率": 8.2123937607,
-          "封板资金": 15387081,
-          "首次封板时间": "130024",
-          "最后封板时间": "130327",
-          "炸板次数": 1,
-          "涨停统计": "2/2",
-          "连板数": 2,
-          "所属行业": "装修装饰"
-        },
-        {
-          "序号": 114,
+          "序号": 110,
           "代码": "003005",
           "名称": "竞业达",
           "涨跌幅": 9.9627561569,
@@ -199455,7 +199067,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 115,
+          "序号": 111,
           "代码": "603283",
           "名称": "赛腾股份",
           "涨跌幅": 9.9886169434,
@@ -199473,7 +199085,7 @@
           "所属行业": "自动化设"
         },
         {
-          "序号": 116,
+          "序号": 112,
           "代码": "300663",
           "名称": "科蓝软件",
           "涨跌幅": 20.0723323822,
@@ -199491,7 +199103,7 @@
           "所属行业": "软件开发"
         },
         {
-          "序号": 117,
+          "序号": 113,
           "代码": "605318",
           "名称": "法狮龙",
           "涨跌幅": 10.0,
@@ -199509,7 +199121,7 @@
           "所属行业": "装修建材"
         },
         {
-          "序号": 118,
+          "序号": 114,
           "代码": "600246",
           "名称": "万通发展",
           "涨跌幅": 10.0358428955,
@@ -199527,7 +199139,7 @@
           "所属行业": "房地产开"
         },
         {
-          "序号": 119,
+          "序号": 115,
           "代码": "002371",
           "名称": "北方华创",
           "涨跌幅": 9.999165535,
@@ -199545,25 +199157,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 120,
-          "代码": "300324",
-          "名称": "旋极信息",
-          "涨跌幅": 20.0396823883,
-          "最新价": 6.05,
-          "成交额": 3048413856,
-          "流通市值": 10345399255.4,
-          "总市值": 10451923081.6,
-          "换手率": 32.4157943726,
-          "封板资金": 75161939,
-          "首次封板时间": "130121",
-          "最后封板时间": "130406",
-          "炸板次数": 2,
-          "涨停统计": "2/2",
-          "连板数": 2,
-          "所属行业": "计算机设"
-        },
-        {
-          "序号": 121,
+          "序号": 116,
           "代码": "603990",
           "名称": "麦迪科技",
           "涨跌幅": 10.0,
@@ -199581,7 +199175,7 @@
           "所属行业": "软件开发"
         },
         {
-          "序号": 122,
+          "序号": 117,
           "代码": "002331",
           "名称": "皖通科技",
           "涨跌幅": 10.0854701996,
@@ -199599,7 +199193,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 123,
+          "序号": 118,
           "代码": "603040",
           "名称": "新坐标",
           "涨跌幅": 10.0,
@@ -199617,7 +199211,7 @@
           "所属行业": "汽车零部"
         },
         {
-          "序号": 124,
+          "序号": 119,
           "代码": "688205",
           "名称": "德科立",
           "涨跌幅": 20.0,
@@ -199635,7 +199229,7 @@
           "所属行业": "通信设备"
         },
         {
-          "序号": 125,
+          "序号": 120,
           "代码": "603038",
           "名称": "华立股份",
           "涨跌幅": 9.979839325,
@@ -199653,7 +199247,7 @@
           "所属行业": "装修建材"
         },
         {
-          "序号": 126,
+          "序号": 121,
           "代码": "688629",
           "名称": "华丰科技",
           "涨跌幅": 20.0,
@@ -199671,7 +199265,7 @@
           "所属行业": "军工电子"
         },
         {
-          "序号": 127,
+          "序号": 122,
           "代码": "002384",
           "名称": "东山精密",
           "涨跌幅": 9.9972419739,
@@ -199689,7 +199283,7 @@
           "所属行业": "元件"
         },
         {
-          "序号": 128,
+          "序号": 123,
           "代码": "300085",
           "名称": "银之杰",
           "涨跌幅": 20.0,
@@ -199707,7 +199301,7 @@
           "所属行业": "软件开发"
         },
         {
-          "序号": 129,
+          "序号": 124,
           "代码": "002947",
           "名称": "恒铭达",
           "涨跌幅": 9.9948215485,
@@ -199725,7 +199319,7 @@
           "所属行业": "消费电子"
         },
         {
-          "序号": 130,
+          "序号": 125,
           "代码": "688371",
           "名称": "菲沃泰",
           "涨跌幅": 20.0260925293,
@@ -199743,7 +199337,7 @@
           "所属行业": "电子化学"
         },
         {
-          "序号": 131,
+          "序号": 126,
           "代码": "688627",
           "名称": "精智达",
           "涨跌幅": 19.9976940155,
@@ -199761,7 +199355,7 @@
           "所属行业": "通用设备"
         },
         {
-          "序号": 132,
+          "序号": 127,
           "代码": "600641",
           "名称": "先导基电",
           "涨跌幅": 9.9841518402,
@@ -199779,7 +199373,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 133,
+          "序号": 128,
           "代码": "003043",
           "名称": "华亚智能",
           "涨跌幅": 10.005437851,
@@ -199797,7 +199391,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 134,
+          "序号": 129,
           "代码": "603800",
           "名称": "洪田股份",
           "涨跌幅": 10.0035858154,
@@ -199815,7 +199409,7 @@
           "所属行业": "专用设备"
         },
         {
-          "序号": 135,
+          "序号": 130,
           "代码": "688809",
           "名称": "强一股份",
           "涨跌幅": 20.0,
@@ -199833,7 +199427,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 136,
+          "序号": 131,
           "代码": "600446",
           "名称": "金证股份",
           "涨跌幅": 10.0362758636,
@@ -199851,7 +199445,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 137,
+          "序号": 132,
           "代码": "002081",
           "名称": "金 螳 螂",
           "涨跌幅": 10.0456619263,
@@ -199869,7 +199463,7 @@
           "所属行业": "装修装饰"
         },
         {
-          "序号": 138,
+          "序号": 133,
           "代码": "000555",
           "名称": "神州信息",
           "涨跌幅": 10.0,
@@ -199887,7 +199481,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 139,
+          "序号": 134,
           "代码": "688361",
           "名称": "中科飞测",
           "涨跌幅": 19.9981594086,
@@ -199905,7 +199499,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 140,
+          "序号": 135,
           "代码": "600683",
           "名称": "京投发展",
           "涨跌幅": 10.0328941345,
@@ -199923,7 +199517,7 @@
           "所属行业": "房地产开"
         },
         {
-          "序号": 141,
+          "序号": 136,
           "代码": "002963",
           "名称": "豪尔赛",
           "涨跌幅": 9.9786167145,
@@ -199941,7 +199535,7 @@
           "所属行业": "装修装饰"
         },
         {
-          "序号": 142,
+          "序号": 137,
           "代码": "920799",
           "名称": "艾融软件",
           "涨跌幅": 30.0000019073,
@@ -199959,7 +199553,7 @@
           "所属行业": "软件开发"
         },
         {
-          "序号": 143,
+          "序号": 138,
           "代码": "600584",
           "名称": "长电科技",
           "涨跌幅": 10.0,
@@ -199977,25 +199571,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 144,
-          "代码": "002409",
-          "名称": "雅克科技",
-          "涨跌幅": 10.0068635941,
-          "最新价": 80.14,
-          "成交额": 1283466208,
-          "流通市值": 25526412944.58,
-          "总市值": 38140844275.2,
-          "换手率": 5.2530827522,
-          "封板资金": 100886402,
-          "首次封板时间": "130415",
-          "最后封板时间": "130509",
-          "炸板次数": 1,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "半导体"
-        },
-        {
-          "序号": 145,
+          "序号": 139,
           "代码": "600850",
           "名称": "电科数字",
           "涨跌幅": 10.0452489853,
@@ -200013,7 +199589,25 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 146,
+          "序号": 140,
+          "代码": "002409",
+          "名称": "雅克科技",
+          "涨跌幅": 10.0068635941,
+          "最新价": 80.14,
+          "成交额": 1283466208,
+          "流通市值": 25526412944.58,
+          "总市值": 38140844275.2,
+          "换手率": 5.2530827522,
+          "封板资金": 100886402,
+          "首次封板时间": "130415",
+          "最后封板时间": "130509",
+          "炸板次数": 1,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "半导体"
+        },
+        {
+          "序号": 141,
           "代码": "000766",
           "名称": "通化金马",
           "涨跌幅": 10.0523557663,
@@ -200031,7 +199625,7 @@
           "所属行业": "化学制药"
         },
         {
-          "序号": 147,
+          "序号": 142,
           "代码": "688343",
           "名称": "云天励飞-U",
           "涨跌幅": 20.0,
@@ -200049,7 +199643,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 148,
+          "序号": 143,
           "代码": "300604",
           "名称": "长川科技",
           "涨跌幅": 20.0023918152,
@@ -200067,7 +199661,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 149,
+          "序号": 144,
           "代码": "002281",
           "名称": "光迅科技",
           "涨跌幅": 9.9949455261,
@@ -200085,7 +199679,7 @@
           "所属行业": "通信设备"
         },
         {
-          "序号": 150,
+          "序号": 145,
           "代码": "688147",
           "名称": "微导纳米",
           "涨跌幅": 19.9954910278,
@@ -200103,7 +199697,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 151,
+          "序号": 146,
           "代码": "601519",
           "名称": "大智慧",
           "涨跌幅": 10.0436677933,
@@ -200121,7 +199715,7 @@
           "所属行业": "软件开发"
         },
         {
-          "序号": 152,
+          "序号": 147,
           "代码": "002065",
           "名称": "东华软件",
           "涨跌幅": 9.9815158844,
@@ -200139,7 +199733,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 153,
+          "序号": 148,
           "代码": "603650",
           "名称": "彤程新材",
           "涨跌幅": 10.0,
@@ -200157,7 +199751,7 @@
           "所属行业": "橡胶"
         },
         {
-          "序号": 154,
+          "序号": 149,
           "代码": "003026",
           "名称": "中晶科技",
           "涨跌幅": 10.0090999603,
@@ -200175,7 +199769,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 155,
+          "序号": 150,
           "代码": "603297",
           "名称": "永新光学",
           "涨跌幅": 10.00228405,
@@ -200193,7 +199787,7 @@
           "所属行业": "光学光电"
         },
         {
-          "序号": 156,
+          "序号": 151,
           "代码": "605358",
           "名称": "立昂微",
           "涨跌幅": 9.9959363937,
@@ -200211,7 +199805,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 157,
+          "序号": 152,
           "代码": "688141",
           "名称": "杰华特",
           "涨跌幅": 20.0072174072,
@@ -200229,7 +199823,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 158,
+          "序号": 153,
           "代码": "002396",
           "名称": "星网锐捷",
           "涨跌幅": 10.0,
@@ -200247,7 +199841,7 @@
           "所属行业": "通信设备"
         },
         {
-          "序号": 159,
+          "序号": 154,
           "代码": "002787",
           "名称": "华源控股",
           "涨跌幅": 10.0,
@@ -200265,7 +199859,7 @@
           "所属行业": "包装印刷"
         },
         {
-          "序号": 160,
+          "序号": 155,
           "代码": "603663",
           "名称": "三祥新材",
           "涨跌幅": 10.0,
@@ -200283,7 +199877,7 @@
           "所属行业": "化学原料"
         },
         {
-          "序号": 161,
+          "序号": 156,
           "代码": "603163",
           "名称": "圣晖集成",
           "涨跌幅": 10.0061388016,
@@ -200301,7 +199895,7 @@
           "所属行业": "专业工程"
         },
         {
-          "序号": 162,
+          "序号": 157,
           "代码": "002837",
           "名称": "英维克",
           "涨跌幅": 10.0065402985,
@@ -200319,7 +199913,7 @@
           "所属行业": "专用设备"
         },
         {
-          "序号": 163,
+          "序号": 158,
           "代码": "600571",
           "名称": "信雅达",
           "涨跌幅": 10.0253801346,
@@ -200337,7 +199931,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 164,
+          "序号": 159,
           "代码": "600095",
           "名称": "湘财股份",
           "涨跌幅": 10.0,
@@ -200355,7 +199949,7 @@
           "所属行业": "证券Ⅱ"
         },
         {
-          "序号": 165,
+          "序号": 160,
           "代码": "605376",
           "名称": "博迁新材",
           "涨跌幅": 10.0,
@@ -200373,7 +199967,7 @@
           "所属行业": "金属新材"
         },
         {
-          "序号": 166,
+          "序号": 161,
           "代码": "688409",
           "名称": "富创精密",
           "涨跌幅": 20.004196167,
@@ -200391,7 +199985,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 167,
+          "序号": 162,
           "代码": "002655",
           "名称": "共达电声",
           "涨跌幅": 9.9959697723,
@@ -200409,7 +200003,7 @@
           "所属行业": "消费电子"
         },
         {
-          "序号": 168,
+          "序号": 163,
           "代码": "002338",
           "名称": "奥普光电",
           "涨跌幅": 10.0122842789,
@@ -200427,7 +200021,7 @@
           "所属行业": "军工电子"
         },
         {
-          "序号": 169,
+          "序号": 164,
           "代码": "001339",
           "名称": "智微智能",
           "涨跌幅": 10.0080709457,
@@ -200445,7 +200039,7 @@
           "所属行业": "计算机设"
         },
         {
-          "序号": 170,
+          "序号": 165,
           "代码": "603950",
           "名称": "长源东谷",
           "涨跌幅": 9.9960174561,
@@ -200463,7 +200057,7 @@
           "所属行业": "汽车零部"
         },
         {
-          "序号": 171,
+          "序号": 166,
           "代码": "002484",
           "名称": "江海股份",
           "涨跌幅": 10.0141038895,
@@ -200481,7 +200075,7 @@
           "所属行业": "元件"
         },
         {
-          "序号": 172,
+          "序号": 167,
           "代码": "000948",
           "名称": "南天信息",
           "涨跌幅": 10.0340137482,
@@ -200499,7 +200093,7 @@
           "所属行业": "软件开发"
         },
         {
-          "序号": 173,
+          "序号": 168,
           "代码": "603303",
           "名称": "得邦照明",
           "涨跌幅": 10.0251893997,
@@ -200517,7 +200111,7 @@
           "所属行业": "照明设备"
         },
         {
-          "序号": 174,
+          "序号": 169,
           "代码": "300377",
           "名称": "赢时胜",
           "涨跌幅": 20.0177936554,
@@ -200535,7 +200129,7 @@
           "所属行业": "软件开发"
         },
         {
-          "序号": 175,
+          "序号": 170,
           "代码": "002649",
           "名称": "博彦科技",
           "涨跌幅": 10.0386095047,
@@ -200553,7 +200147,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 176,
+          "序号": 171,
           "代码": "002957",
           "名称": "科瑞技术",
           "涨跌幅": 10.0235290527,
@@ -200571,25 +200165,7 @@
           "所属行业": "自动化设"
         },
         {
-          "序号": 177,
-          "代码": "603083",
-          "名称": "剑桥科技",
-          "涨跌幅": 9.9968757629,
-          "最新价": 105.63,
-          "成交额": 3720132960,
-          "流通市值": 29110399839.989998,
-          "总市值": 40846737351.84,
-          "换手率": 13.2873592377,
-          "封板资金": 117249300,
-          "首次封板时间": "130954",
-          "最后封板时间": "132527",
-          "炸板次数": 2,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "通信设备"
-        },
-        {
-          "序号": 178,
+          "序号": 172,
           "代码": "000988",
           "名称": "华工科技",
           "涨跌幅": 10.0085248947,
@@ -200607,7 +200183,25 @@
           "所属行业": "自动化设"
         },
         {
-          "序号": 179,
+          "序号": 173,
+          "代码": "603083",
+          "名称": "剑桥科技",
+          "涨跌幅": 9.9968757629,
+          "最新价": 105.63,
+          "成交额": 3720132960,
+          "流通市值": 29110399839.989998,
+          "总市值": 40846737351.84,
+          "换手率": 13.2873592377,
+          "封板资金": 117249300,
+          "首次封板时间": "130954",
+          "最后封板时间": "132527",
+          "炸板次数": 2,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "通信设备"
+        },
+        {
+          "序号": 174,
           "代码": "003033",
           "名称": "征和工业",
           "涨跌幅": 10.0031461716,
@@ -200625,7 +200219,7 @@
           "所属行业": "摩托车及"
         },
         {
-          "序号": 180,
+          "序号": 175,
           "代码": "605588",
           "名称": "冠石科技",
           "涨跌幅": 10.015748024,
@@ -200643,7 +200237,7 @@
           "所属行业": "光学光电"
         },
         {
-          "序号": 181,
+          "序号": 176,
           "代码": "603960",
           "名称": "克来机电",
           "涨跌幅": 10.0195503235,
@@ -200661,25 +200255,7 @@
           "所属行业": "汽车零部"
         },
         {
-          "序号": 182,
-          "代码": "002943",
-          "名称": "宇晶股份",
-          "涨跌幅": 9.9951715469,
-          "最新价": 22.78,
-          "成交额": 446856320,
-          "流通市值": 4299878651.1,
-          "总市值": 6078523806.64,
-          "换手率": 10.7751054764,
-          "封板资金": 3450486,
-          "首次封板时间": "131003",
-          "最后封板时间": "142430",
-          "炸板次数": 4,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "通用设备"
-        },
-        {
-          "序号": 183,
+          "序号": 177,
           "代码": "002290",
           "名称": "禾盛新材",
           "涨跌幅": 10.006313324,
@@ -200697,7 +200273,25 @@
           "所属行业": "家电零部"
         },
         {
-          "序号": 184,
+          "序号": 178,
+          "代码": "002943",
+          "名称": "宇晶股份",
+          "涨跌幅": 9.9951715469,
+          "最新价": 22.78,
+          "成交额": 446856320,
+          "流通市值": 4299878651.1,
+          "总市值": 6078523806.64,
+          "换手率": 10.7751054764,
+          "封板资金": 3450486,
+          "首次封板时间": "131003",
+          "最后封板时间": "142430",
+          "炸板次数": 4,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "通用设备"
+        },
+        {
+          "序号": 179,
           "代码": "603955",
           "名称": "灵动股份",
           "涨跌幅": 9.992193222,
@@ -200715,7 +200309,7 @@
           "所属行业": "基础建设"
         },
         {
-          "序号": 185,
+          "序号": 180,
           "代码": "002152",
           "名称": "广电运通",
           "涨跌幅": 9.9740934372,
@@ -200733,7 +200327,7 @@
           "所属行业": "计算机设"
         },
         {
-          "序号": 186,
+          "序号": 181,
           "代码": "688172",
           "名称": "燕东微",
           "涨跌幅": 20.0127067566,
@@ -200751,7 +200345,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 187,
+          "序号": 182,
           "代码": "603927",
           "名称": "中科软",
           "涨跌幅": 9.9659290314,
@@ -200769,7 +200363,7 @@
           "所属行业": "软件开发"
         },
         {
-          "序号": 188,
+          "序号": 183,
           "代码": "603626",
           "名称": "科森科技",
           "涨跌幅": 9.9872503281,
@@ -200787,7 +200381,7 @@
           "所属行业": "消费电子"
         },
         {
-          "序号": 189,
+          "序号": 184,
           "代码": "301392",
           "名称": "汇成真空",
           "涨跌幅": 19.9960517883,
@@ -200805,7 +200399,7 @@
           "所属行业": "专用设备"
         },
         {
-          "序号": 190,
+          "序号": 185,
           "代码": "300508",
           "名称": "维宏股份",
           "涨跌幅": 20.0052433014,
@@ -200823,7 +200417,7 @@
           "所属行业": "计算机设"
         },
         {
-          "序号": 191,
+          "序号": 186,
           "代码": "002889",
           "名称": "东方嘉盛",
           "涨跌幅": 10.0337266922,
@@ -200841,7 +200435,7 @@
           "所属行业": "物流"
         },
         {
-          "序号": 192,
+          "序号": 187,
           "代码": "002723",
           "名称": "小崧股份",
           "涨跌幅": 10.0591716766,
@@ -200859,7 +200453,7 @@
           "所属行业": "照明设备"
         },
         {
-          "序号": 193,
+          "序号": 188,
           "代码": "600839",
           "名称": "四川长虹",
           "涨跌幅": 9.9502487183,
@@ -200877,7 +200471,7 @@
           "所属行业": "黑色家电"
         },
         {
-          "序号": 194,
+          "序号": 189,
           "代码": "301717",
           "名称": "超纯应材",
           "涨跌幅": 20.0018501282,
@@ -200895,7 +200489,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 195,
+          "序号": 190,
           "代码": "603956",
           "名称": "威派格",
           "涨跌幅": 10.0682592392,
@@ -200913,7 +200507,7 @@
           "所属行业": "专用设备"
         },
         {
-          "序号": 196,
+          "序号": 191,
           "代码": "603400",
           "名称": "华之杰",
           "涨跌幅": 10.0,
@@ -200931,7 +200525,7 @@
           "所属行业": "通用设备"
         },
         {
-          "序号": 197,
+          "序号": 192,
           "代码": "603739",
           "名称": "蔚蓝生物",
           "涨跌幅": 10.0286531448,
@@ -200949,7 +200543,7 @@
           "所属行业": "化学制品"
         },
         {
-          "序号": 198,
+          "序号": 193,
           "代码": "002825",
           "名称": "纳尔股份",
           "涨跌幅": 10.0,
@@ -200967,7 +200561,7 @@
           "所属行业": "塑料"
         },
         {
-          "序号": 199,
+          "序号": 194,
           "代码": "300820",
           "名称": "英杰电气",
           "涨跌幅": 20.0099182129,
@@ -200985,7 +200579,7 @@
           "所属行业": "其他电源"
         },
         {
-          "序号": 200,
+          "序号": 195,
           "代码": "688785",
           "名称": "恒运昌",
           "涨跌幅": 20.0,
@@ -201003,7 +200597,7 @@
           "所属行业": "其他电源"
         },
         {
-          "序号": 201,
+          "序号": 196,
           "代码": "688797",
           "名称": "臻宝科技",
           "涨跌幅": 19.9986076355,
@@ -201021,7 +200615,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 202,
+          "序号": 197,
           "代码": "603655",
           "名称": "朗博科技",
           "涨跌幅": 10.0158147812,
@@ -201039,7 +200633,7 @@
           "所属行业": "汽车零部"
         },
         {
-          "序号": 203,
+          "序号": 198,
           "代码": "688143",
           "名称": "长盈通",
           "涨跌幅": 20.0044059753,
@@ -201057,7 +200651,7 @@
           "所属行业": "通信设备"
         },
         {
-          "序号": 204,
+          "序号": 199,
           "代码": "688347",
           "名称": "华虹宏力",
           "涨跌幅": 20.0,
@@ -201075,7 +200669,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 205,
+          "序号": 200,
           "代码": "300473",
           "名称": "德尔股份",
           "涨跌幅": 20.0,
@@ -201093,7 +200687,25 @@
           "所属行业": "汽车零部"
         },
         {
-          "序号": 206,
+          "序号": 201,
+          "代码": "300473",
+          "名称": "德尔股份",
+          "涨跌幅": 20.0,
+          "最新价": 52.8,
+          "成交额": 746361328,
+          "流通市值": 8084960294.4,
+          "总市值": 9116573822.4,
+          "换手率": 10.1500244141,
+          "封板资金": 5570400,
+          "首次封板时间": "132615",
+          "最后封板时间": "134015",
+          "炸板次数": 6,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "汽车零部"
+        },
+        {
+          "序号": 202,
           "代码": "603005",
           "名称": "晶方科技",
           "涨跌幅": 10.0158977509,
@@ -201111,7 +200723,25 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 207,
+          "序号": 203,
+          "代码": "603005",
+          "名称": "晶方科技",
+          "涨跌幅": 10.0158977509,
+          "最新价": 20.76,
+          "成交额": 797054368,
+          "流通市值": 13523562364.560001,
+          "总市值": 13539084741.12,
+          "换手率": 6.0866503716,
+          "封板资金": 17070221,
+          "首次封板时间": "132618",
+          "最后封板时间": "141033",
+          "炸板次数": 7,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "半导体"
+        },
+        {
+          "序号": 204,
           "代码": "001326",
           "名称": "联域股份",
           "涨跌幅": 9.9980545044,
@@ -201129,7 +200759,25 @@
           "所属行业": "照明设备"
         },
         {
-          "序号": 208,
+          "序号": 205,
+          "代码": "001326",
+          "名称": "联域股份",
+          "涨跌幅": 9.9980545044,
+          "最新价": 56.55,
+          "成交额": 83193729,
+          "流通市值": 1610615422.6499999,
+          "总市值": 4139460000.0,
+          "换手率": 5.4649963379,
+          "封板资金": 1521195,
+          "首次封板时间": "132624",
+          "最后封板时间": "132948",
+          "炸板次数": 1,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "照明设备"
+        },
+        {
+          "序号": 206,
           "代码": "600353",
           "名称": "旭光电子",
           "涨跌幅": 10.0067157745,
@@ -201145,6 +200793,42 @@
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "其他电子"
+        },
+        {
+          "序号": 207,
+          "代码": "600353",
+          "名称": "旭光电子",
+          "涨跌幅": 10.0067157745,
+          "最新价": 16.38,
+          "成交额": 657346032,
+          "流通市值": 13575926784.42,
+          "总市值": 13575926669.759998,
+          "换手率": 5.0241398811,
+          "封板资金": 17975739,
+          "首次封板时间": "132634",
+          "最后封板时间": "133955",
+          "炸板次数": 6,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "其他电子"
+        },
+        {
+          "序号": 208,
+          "代码": "688552",
+          "名称": "航天南湖",
+          "涨跌幅": 19.9916706085,
+          "最新价": 28.81,
+          "成交额": 323548800,
+          "流通市值": 9716114880.0,
+          "总市值": 9716114880.0,
+          "换手率": 3.5518176556,
+          "封板资金": 4167885,
+          "首次封板时间": "132637",
+          "最后封板时间": "133804",
+          "炸板次数": 2,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "军工电子"
         },
         {
           "序号": 209,
@@ -201274,8 +200958,8 @@
         },
         {
           "序号": 216,
-          "代码": "600280",
-          "名称": "中央商场",
+          "代码": "603316",
+          "名称": "诚邦股份",
           "涨跌幅": 10.0,
           "最新价": 9.35,
           "成交额": 154165276,
@@ -201288,7 +200972,7 @@
           "炸板次数": 4,
           "涨停统计": "1/1",
           "连板数": 1,
-          "所属行业": "一般零售"
+          "所属行业": "半导体"
         },
         {
           "序号": 217,
@@ -201472,24 +201156,6 @@
         },
         {
           "序号": 227,
-          "代码": "002913",
-          "名称": "奥士康",
-          "涨跌幅": 10.0047636032,
-          "最新价": 69.27,
-          "成交额": 1210027856,
-          "流通市值": 21157754265.48,
-          "总市值": 21983562666.239998,
-          "换手率": 6.0743398666,
-          "封板资金": 30149767,
-          "首次封板时间": "132815",
-          "最后封板时间": "143412",
-          "炸板次数": 10,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "元件"
-        },
-        {
-          "序号": 228,
           "代码": "000029",
           "名称": "深深房Ａ",
           "涨跌幅": 10.027100563,
@@ -201505,6 +201171,24 @@
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "房地产开"
+        },
+        {
+          "序号": 228,
+          "代码": "002913",
+          "名称": "奥士康",
+          "涨跌幅": 10.0047636032,
+          "最新价": 69.27,
+          "成交额": 1210027856,
+          "流通市值": 21157754265.48,
+          "总市值": 21983562666.239998,
+          "换手率": 6.0743398666,
+          "封板资金": 30149767,
+          "首次封板时间": "132815",
+          "最后封板时间": "143412",
+          "炸板次数": 10,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "元件"
         },
         {
           "序号": 229,
@@ -202408,24 +202092,6 @@
         },
         {
           "序号": 279,
-          "代码": "601869",
-          "名称": "长飞光纤",
-          "涨跌幅": 9.9995031357,
-          "最新价": 221.44,
-          "成交额": 2568154368,
-          "流通市值": 89979556252.16,
-          "总市值": 183331306229.76,
-          "换手率": 2.9740316868,
-          "封板资金": 82884992,
-          "首次封板时间": "134454",
-          "最后封板时间": "135942",
-          "炸板次数": 1,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "通信设备"
-        },
-        {
-          "序号": 280,
           "代码": "002353",
           "名称": "杰瑞股份",
           "涨跌幅": 10.0015411377,
@@ -202441,6 +202107,24 @@
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "专用设备"
+        },
+        {
+          "序号": 280,
+          "代码": "601869",
+          "名称": "长飞光纤",
+          "涨跌幅": 9.9995031357,
+          "最新价": 221.44,
+          "成交额": 2568154368,
+          "流通市值": 89979556252.16,
+          "总市值": 183331306229.76,
+          "换手率": 2.9740316868,
+          "封板资金": 82884992,
+          "首次封板时间": "134454",
+          "最后封板时间": "135942",
+          "炸板次数": 1,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "通信设备"
         },
         {
           "序号": 281,
@@ -203794,24 +203478,6 @@
         },
         {
           "序号": 356,
-          "代码": "000657",
-          "名称": "中钨高新",
-          "涨跌幅": 10.0090723038,
-          "最新价": 36.38,
-          "成交额": 2344273712,
-          "流通市值": 52876584014.66,
-          "总市值": 82894914441.92001,
-          "换手率": 4.6402888298,
-          "封板资金": 36903835,
-          "首次封板时间": "143412",
-          "最后封板时间": "143412",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "小金属"
-        },
-        {
-          "序号": 357,
           "代码": "002885",
           "名称": "京泉华",
           "涨跌幅": 10.0179958344,
@@ -203827,6 +203493,24 @@
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "其他电子"
+        },
+        {
+          "序号": 357,
+          "代码": "000657",
+          "名称": "中钨高新",
+          "涨跌幅": 10.0090723038,
+          "最新价": 36.38,
+          "成交额": 2344273712,
+          "流通市值": 52876584014.66,
+          "总市值": 82894914441.92001,
+          "换手率": 4.6402888298,
+          "封板资金": 36903835,
+          "首次封板时间": "143412",
+          "最后封板时间": "143412",
+          "炸板次数": 0,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "小金属"
         },
         {
           "序号": 358,
@@ -204154,24 +203838,6 @@
         },
         {
           "序号": 376,
-          "代码": "002938",
-          "名称": "鹏鼎控股",
-          "涨跌幅": 10.0,
-          "最新价": 50.38,
-          "成交额": 2042141520,
-          "流通市值": 116551074503.38,
-          "总市值": 116757496729.28,
-          "换手率": 1.8285921812,
-          "封板资金": 24152172,
-          "首次封板时间": "144130",
-          "最后封板时间": "144130",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "元件"
-        },
-        {
-          "序号": 377,
           "代码": "301611",
           "名称": "珂玛科技",
           "涨跌幅": 20.0,
@@ -204187,6 +203853,24 @@
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "半导体"
+        },
+        {
+          "序号": 377,
+          "代码": "002938",
+          "名称": "鹏鼎控股",
+          "涨跌幅": 10.0,
+          "最新价": 50.38,
+          "成交额": 2042141520,
+          "流通市值": 116551074503.38,
+          "总市值": 116757496729.28,
+          "换手率": 1.8285921812,
+          "封板资金": 24152172,
+          "首次封板时间": "144130",
+          "最后封板时间": "144130",
+          "炸板次数": 0,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "元件"
         },
         {
           "序号": 378,
@@ -204424,24 +204108,6 @@
         },
         {
           "序号": 391,
-          "代码": "603938",
-          "名称": "三孚股份",
-          "涨跌幅": 9.9880142212,
-          "最新价": 27.53,
-          "成交额": 232953965,
-          "流通市值": 10533652402.41,
-          "总市值": 10533652374.880001,
-          "换手率": 2.3031718731,
-          "封板资金": 2953969,
-          "首次封板时间": "144604",
-          "最后封板时间": "144604",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "化学原料"
-        },
-        {
-          "序号": 392,
           "代码": "603895",
           "名称": "天永智能",
           "涨跌幅": 10.0,
@@ -204457,6 +204123,24 @@
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "专用设备"
+        },
+        {
+          "序号": 392,
+          "代码": "603938",
+          "名称": "三孚股份",
+          "涨跌幅": 9.9880142212,
+          "最新价": 27.53,
+          "成交额": 232953965,
+          "流通市值": 10533652402.41,
+          "总市值": 10533652374.880001,
+          "换手率": 2.3031718731,
+          "封板资金": 2953969,
+          "首次封板时间": "144604",
+          "最后封板时间": "144604",
+          "炸板次数": 0,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "化学原料"
         },
         {
           "序号": 393,
@@ -204911,7 +204595,7 @@
       ]
     },
     "failed_2026-11-27": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
@@ -206505,7 +206189,7 @@
       ]
     },
     "failed_2026-11-30": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
@@ -207122,46 +206806,10 @@
       ]
     },
     "limits_2026-11-30": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
-          "代码": "603030",
-          "名称": "全筑股份",
-          "涨跌幅": 10.1265821457,
-          "最新价": 3.48,
-          "成交额": 128479804,
-          "流通市值": 4582928649.6,
-          "总市值": 4582928649.6,
-          "换手率": 2.8034431934,
-          "封板资金": 154938902,
-          "首次封板时间": "092500",
-          "最后封板时间": "092500",
-          "炸板次数": 0,
-          "涨停统计": "10/8",
-          "连板数": 5,
-          "所属行业": "装修装饰"
-        },
-        {
-          "序号": 2,
-          "代码": "002197",
-          "名称": "证通电子",
-          "涨跌幅": 10.0515460968,
-          "最新价": 8.54,
-          "成交额": 31032823,
-          "流通市值": 4560360102.48,
-          "总市值": 5246659405.12,
-          "换手率": 0.680490613,
-          "封板资金": 721247237,
-          "首次封板时间": "092500",
-          "最后封板时间": "092500",
-          "炸板次数": 0,
-          "涨停统计": "9/5",
-          "连板数": 4,
-          "所属行业": "计算机设"
-        },
-        {
-          "序号": 3,
           "代码": "000158",
           "名称": "常山北明",
           "涨跌幅": 10.0196466446,
@@ -207179,25 +206827,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 4,
-          "代码": "603373",
-          "名称": "安邦护卫",
-          "涨跌幅": 10.0083169937,
-          "最新价": 39.68,
-          "成交额": 18167885,
-          "流通市值": 2523733351.68,
-          "总市值": 5973333356.8,
-          "换手率": 0.7198812962,
-          "封板资金": 53101363,
-          "首次封板时间": "092500",
-          "最后封板时间": "092500",
-          "炸板次数": 0,
-          "涨停统计": "3/3",
-          "连板数": 3,
-          "所属行业": "专业服务"
-        },
-        {
-          "序号": 5,
+          "序号": 2,
           "代码": "002261",
           "名称": "拓维信息",
           "涨跌幅": 10.0173454285,
@@ -207212,6 +206842,60 @@
           "炸板次数": 0,
           "涨停统计": "3/3",
           "连板数": 3,
+          "所属行业": "软件开发"
+        },
+        {
+          "序号": 3,
+          "代码": "002197",
+          "名称": "证通电子",
+          "涨跌幅": 10.0515460968,
+          "最新价": 8.54,
+          "成交额": 31032823,
+          "流通市值": 4560360102.48,
+          "总市值": 5246659405.12,
+          "换手率": 0.680490613,
+          "封板资金": 721247237,
+          "首次封板时间": "092500",
+          "最后封板时间": "092500",
+          "炸板次数": 0,
+          "涨停统计": "9/5",
+          "连板数": 4,
+          "所属行业": "计算机设"
+        },
+        {
+          "序号": 4,
+          "代码": "002344",
+          "名称": "海宁皮城",
+          "涨跌幅": 10.0,
+          "最新价": 4.07,
+          "成交额": 31854669,
+          "流通市值": 5215501874.440001,
+          "总市值": 5220251027.200001,
+          "换手率": 0.6107690334,
+          "封板资金": 465910808,
+          "首次封板时间": "092500",
+          "最后封板时间": "092500",
+          "炸板次数": 0,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "一般零售"
+        },
+        {
+          "序号": 5,
+          "代码": "300047",
+          "名称": "天源迪科",
+          "涨跌幅": 20.0,
+          "最新价": 10.44,
+          "成交额": 208742705,
+          "流通市值": 6061211550.36,
+          "总市值": 6658054375.679999,
+          "换手率": 3.4439105988,
+          "封板资金": 244615526,
+          "首次封板时间": "092500",
+          "最后封板时间": "092500",
+          "炸板次数": 0,
+          "涨停统计": "2/2",
+          "连板数": 2,
           "所属行业": "软件开发"
         },
         {
@@ -207234,78 +206918,6 @@
         },
         {
           "序号": 7,
-          "代码": "600520",
-          "名称": "三佳科技",
-          "涨跌幅": 10.01359272,
-          "最新价": 24.28,
-          "成交额": 66388804,
-          "流通市值": 3846680400.0,
-          "总市值": 3879667208.0,
-          "换手率": 1.7258726358,
-          "封板资金": 128523752,
-          "首次封板时间": "092500",
-          "最后封板时间": "092500",
-          "炸板次数": 0,
-          "涨停统计": "8/4",
-          "连板数": 3,
-          "所属行业": "半导体"
-        },
-        {
-          "序号": 8,
-          "代码": "603608",
-          "名称": "天创股份",
-          "涨跌幅": 10.0,
-          "最新价": 16.28,
-          "成交额": 31142354,
-          "流通市值": 6919483255.52,
-          "总市值": 6919483190.400001,
-          "换手率": 0.4500676095,
-          "封板资金": 107236018,
-          "首次封板时间": "092500",
-          "最后封板时间": "092500",
-          "炸板次数": 0,
-          "涨停统计": "5/3",
-          "连板数": 2,
-          "所属行业": "服装家纺"
-        },
-        {
-          "序号": 9,
-          "代码": "002344",
-          "名称": "海宁皮城",
-          "涨跌幅": 10.0,
-          "最新价": 4.07,
-          "成交额": 31854669,
-          "流通市值": 5215501874.440001,
-          "总市值": 5220251027.200001,
-          "换手率": 0.6107690334,
-          "封板资金": 465910808,
-          "首次封板时间": "092500",
-          "最后封板时间": "092500",
-          "炸板次数": 0,
-          "涨停统计": "2/2",
-          "连板数": 2,
-          "所属行业": "一般零售"
-        },
-        {
-          "序号": 10,
-          "代码": "002930",
-          "名称": "宏川智慧",
-          "涨跌幅": 10.0299406052,
-          "最新价": 7.35,
-          "成交额": 21008623,
-          "流通市值": 3185622454.35,
-          "总市值": 3366338337.6,
-          "换手率": 0.6594824791,
-          "封板资金": 68831162,
-          "首次封板时间": "092500",
-          "最后封板时间": "092500",
-          "炸板次数": 0,
-          "涨停统计": "2/2",
-          "连板数": 2,
-          "所属行业": "物流"
-        },
-        {
-          "序号": 11,
           "代码": "002642",
           "名称": "荣联科技",
           "涨跌幅": 10.0436677933,
@@ -207323,25 +206935,79 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 12,
-          "代码": "300047",
-          "名称": "天源迪科",
-          "涨跌幅": 20.0,
-          "最新价": 10.44,
-          "成交额": 208742705,
-          "流通市值": 6061211550.36,
-          "总市值": 6658054375.679999,
-          "换手率": 3.4439105988,
-          "封板资金": 244615526,
+          "序号": 8,
+          "代码": "603030",
+          "名称": "全筑股份",
+          "涨跌幅": 10.1265821457,
+          "最新价": 3.48,
+          "成交额": 128479804,
+          "流通市值": 4582928649.6,
+          "总市值": 4582928649.6,
+          "换手率": 2.8034431934,
+          "封板资金": 154938902,
+          "首次封板时间": "092500",
+          "最后封板时间": "092500",
+          "炸板次数": 0,
+          "涨停统计": "10/8",
+          "连板数": 5,
+          "所属行业": "装修装饰"
+        },
+        {
+          "序号": 9,
+          "代码": "600520",
+          "名称": "三佳科技",
+          "涨跌幅": 10.01359272,
+          "最新价": 24.28,
+          "成交额": 66388804,
+          "流通市值": 3846680400.0,
+          "总市值": 3879667208.0,
+          "换手率": 1.7258726358,
+          "封板资金": 128523752,
+          "首次封板时间": "092500",
+          "最后封板时间": "092500",
+          "炸板次数": 0,
+          "涨停统计": "8/4",
+          "连板数": 3,
+          "所属行业": "半导体"
+        },
+        {
+          "序号": 10,
+          "代码": "603608",
+          "名称": "天创股份",
+          "涨跌幅": 10.0,
+          "最新价": 16.28,
+          "成交额": 31142354,
+          "流通市值": 6919483255.52,
+          "总市值": 6919483190.400001,
+          "换手率": 0.4500676095,
+          "封板资金": 107236018,
+          "首次封板时间": "092500",
+          "最后封板时间": "092500",
+          "炸板次数": 0,
+          "涨停统计": "5/3",
+          "连板数": 2,
+          "所属行业": "服装家纺"
+        },
+        {
+          "序号": 11,
+          "代码": "002930",
+          "名称": "宏川智慧",
+          "涨跌幅": 10.0299406052,
+          "最新价": 7.35,
+          "成交额": 21008623,
+          "流通市值": 3185622454.35,
+          "总市值": 3366338337.6,
+          "换手率": 0.6594824791,
+          "封板资金": 68831162,
           "首次封板时间": "092500",
           "最后封板时间": "092500",
           "炸板次数": 0,
           "涨停统计": "2/2",
           "连板数": 2,
-          "所属行业": "软件开发"
+          "所属行业": "物流"
         },
         {
-          "序号": 13,
+          "序号": 12,
           "代码": "002445",
           "名称": "中南文化",
           "涨跌幅": 10.0313472748,
@@ -207359,22 +207025,40 @@
           "所属行业": "通用设备"
         },
         {
+          "序号": 13,
+          "代码": "603373",
+          "名称": "安邦护卫",
+          "涨跌幅": 10.0083169937,
+          "最新价": 39.68,
+          "成交额": 18167885,
+          "流通市值": 2523733351.68,
+          "总市值": 5973333356.8,
+          "换手率": 0.7198812962,
+          "封板资金": 53101363,
+          "首次封板时间": "092500",
+          "最后封板时间": "092500",
+          "炸板次数": 0,
+          "涨停统计": "3/3",
+          "连板数": 3,
+          "所属行业": "专业服务"
+        },
+        {
           "序号": 14,
-          "代码": "603080",
-          "名称": "新疆火炬",
-          "涨跌幅": 9.9763870239,
-          "最新价": 18.63,
-          "成交额": 22333644,
-          "流通市值": 2636145000.0,
-          "总市值": 2636145000.0,
-          "换手率": 0.8472084999,
-          "封板资金": 23468211,
+          "代码": "600410",
+          "名称": "华胜天成",
+          "涨跌幅": 10.0,
+          "最新价": 22.99,
+          "成交额": 625788288,
+          "流通市值": 25208412762.17,
+          "总市值": 25208412877.12,
+          "换手率": 2.4824581146,
+          "封板资金": 786836267,
           "首次封板时间": "092502",
           "最后封板时间": "092502",
           "炸板次数": 0,
           "涨停统计": "2/2",
           "连板数": 2,
-          "所属行业": "燃气Ⅱ"
+          "所属行业": "IT服务Ⅱ"
         },
         {
           "序号": 15,
@@ -207414,24 +207098,6 @@
         },
         {
           "序号": 17,
-          "代码": "600410",
-          "名称": "华胜天成",
-          "涨跌幅": 10.0,
-          "最新价": 22.99,
-          "成交额": 625788288,
-          "流通市值": 25208412762.17,
-          "总市值": 25208412877.12,
-          "换手率": 2.4824581146,
-          "封板资金": 786836267,
-          "首次封板时间": "092502",
-          "最后封板时间": "092502",
-          "炸板次数": 0,
-          "涨停统计": "2/2",
-          "连板数": 2,
-          "所属行业": "IT服务Ⅱ"
-        },
-        {
-          "序号": 18,
           "代码": "600589",
           "名称": "大位科技",
           "涨跌幅": 9.9494094849,
@@ -207449,7 +207115,7 @@
           "所属行业": "IT服务Ⅱ"
         },
         {
-          "序号": 19,
+          "序号": 18,
           "代码": "600381",
           "名称": "青海春天",
           "涨跌幅": 9.8958339691,
@@ -207465,6 +207131,24 @@
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "食品加工"
+        },
+        {
+          "序号": 19,
+          "代码": "603080",
+          "名称": "新疆火炬",
+          "涨跌幅": 9.9763870239,
+          "最新价": 18.63,
+          "成交额": 22333644,
+          "流通市值": 2636145000.0,
+          "总市值": 2636145000.0,
+          "换手率": 0.8472084999,
+          "封板资金": 23468211,
+          "首次封板时间": "092502",
+          "最后封板时间": "092502",
+          "炸板次数": 0,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "燃气Ⅱ"
         },
         {
           "序号": 20,
@@ -207900,24 +207584,6 @@
         },
         {
           "序号": 44,
-          "代码": "603232",
-          "名称": "格尔软件",
-          "涨跌幅": 9.9688472748,
-          "最新价": 14.12,
-          "成交额": 104980977,
-          "流通市值": 3265955929.3999996,
-          "总市值": 3283543801.3999996,
-          "换手率": 3.2551746368,
-          "封板资金": 79263749,
-          "首次封板时间": "093233",
-          "最后封板时间": "093233",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "软件开发"
-        },
-        {
-          "序号": 45,
           "代码": "002298",
           "名称": "中电鑫龙",
           "涨跌幅": 10.0515460968,
@@ -207935,7 +207601,7 @@
           "所属行业": "电网设备"
         },
         {
-          "序号": 46,
+          "序号": 45,
           "代码": "002281",
           "名称": "光迅科技",
           "涨跌幅": 10.0057439804,
@@ -207953,7 +207619,7 @@
           "所属行业": "通信设备"
         },
         {
-          "序号": 47,
+          "序号": 46,
           "代码": "600825",
           "名称": "新华传媒",
           "涨跌幅": 10.0323629379,
@@ -207971,7 +207637,7 @@
           "所属行业": "出版"
         },
         {
-          "序号": 48,
+          "序号": 47,
           "代码": "603040",
           "名称": "新坐标",
           "涨跌幅": 9.988776207,
@@ -207987,6 +207653,24 @@
           "涨停统计": "6/4",
           "连板数": 2,
           "所属行业": "汽车零部"
+        },
+        {
+          "序号": 48,
+          "代码": "002272",
+          "名称": "川润股份",
+          "涨跌幅": 10.0371751785,
+          "最新价": 11.84,
+          "成交额": 596765776,
+          "流通市值": 4960140352.32,
+          "总市值": 5740947184.64,
+          "换手率": 12.1189889908,
+          "封板资金": 21938336,
+          "首次封板时间": "093421",
+          "最后封板时间": "104836",
+          "炸板次数": 8,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "通用设备"
         },
         {
           "序号": 49,
@@ -208962,24 +208646,6 @@
         },
         {
           "序号": 103,
-          "代码": "002892",
-          "名称": "科力尔",
-          "涨跌幅": 10.057803154,
-          "最新价": 9.52,
-          "成交额": 170575963,
-          "流通市值": 4770699861.2,
-          "总市值": 8037890452.48,
-          "换手率": 3.6831367016,
-          "封板资金": 38028877,
-          "首次封板时间": "104639",
-          "最后封板时间": "104639",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "电机Ⅱ"
-        },
-        {
-          "序号": 104,
           "代码": "603236",
           "名称": "移远通信",
           "涨跌幅": 10.0058374405,
@@ -208997,7 +208663,7 @@
           "所属行业": "通信设备"
         },
         {
-          "序号": 105,
+          "序号": 104,
           "代码": "001339",
           "名称": "智微智能",
           "涨跌幅": 9.9963312149,
@@ -209015,7 +208681,7 @@
           "所属行业": "计算机设"
         },
         {
-          "序号": 106,
+          "序号": 105,
           "代码": "603667",
           "名称": "五洲新春",
           "涨跌幅": 9.9959030151,
@@ -209033,7 +208699,7 @@
           "所属行业": "通用设备"
         },
         {
-          "序号": 107,
+          "序号": 106,
           "代码": "003029",
           "名称": "吉大正元",
           "涨跌幅": 9.9801721573,
@@ -209051,7 +208717,7 @@
           "所属行业": "软件开发"
         },
         {
-          "序号": 108,
+          "序号": 107,
           "代码": "600715",
           "名称": "文投控股",
           "涨跌幅": 10.1818180084,
@@ -209069,7 +208735,7 @@
           "所属行业": "游戏Ⅱ"
         },
         {
-          "序号": 109,
+          "序号": 108,
           "代码": "300984",
           "名称": "金沃股份",
           "涨跌幅": 19.9923248291,
@@ -209087,7 +208753,7 @@
           "所属行业": "通用设备"
         },
         {
-          "序号": 110,
+          "序号": 109,
           "代码": "300688",
           "名称": "创业黑马",
           "涨跌幅": 20.0,
@@ -209105,7 +208771,7 @@
           "所属行业": "教育"
         },
         {
-          "序号": 111,
+          "序号": 110,
           "代码": "002164",
           "名称": "宁波东力",
           "涨跌幅": 10.0129480362,
@@ -209121,6 +208787,24 @@
           "涨停统计": "6/5",
           "连板数": 2,
           "所属行业": "通用设备"
+        },
+        {
+          "序号": 111,
+          "代码": "002048",
+          "名称": "宁波华翔",
+          "涨跌幅": 9.9773244858,
+          "最新价": 19.4,
+          "成交额": 973400000,
+          "流通市值": 13738504634.8,
+          "总市值": 15756705763.199999,
+          "换手率": 7.3084549904,
+          "封板资金": 31772641,
+          "首次封板时间": "105206",
+          "最后封板时间": "134006",
+          "炸板次数": 8,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "汽车零部"
         },
         {
           "序号": 112,
@@ -209214,24 +208898,6 @@
         },
         {
           "序号": 117,
-          "代码": "688203",
-          "名称": "海正生材",
-          "涨跌幅": 19.9745559692,
-          "最新价": 18.86,
-          "成交额": 346169008,
-          "流通市值": 3822508362.48,
-          "总市值": 3822508362.48,
-          "换手率": 9.8185138702,
-          "封板资金": 34792230,
-          "首次封板时间": "105809",
-          "最后封板时间": "105809",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "塑料"
-        },
-        {
-          "序号": 118,
           "代码": "301313",
           "名称": "凡拓数创",
           "涨跌幅": 20.0024986267,
@@ -209247,6 +208913,24 @@
           "涨停统计": "1/1",
           "连板数": 1,
           "所属行业": "数字媒体"
+        },
+        {
+          "序号": 118,
+          "代码": "688203",
+          "名称": "海正生材",
+          "涨跌幅": 19.9745559692,
+          "最新价": 18.86,
+          "成交额": 346169008,
+          "流通市值": 3822508362.48,
+          "总市值": 3822508362.48,
+          "换手率": 9.8185138702,
+          "封板资金": 34792230,
+          "首次封板时间": "105809",
+          "最后封板时间": "105809",
+          "炸板次数": 0,
+          "涨停统计": "1/1",
+          "连板数": 1,
+          "所属行业": "塑料"
         },
         {
           "序号": 119,
@@ -209880,24 +209564,6 @@
         },
         {
           "序号": 154,
-          "代码": "002837",
-          "名称": "英维克",
-          "涨跌幅": 9.9881086349,
-          "最新价": 37.0,
-          "成交额": 2231671888,
-          "流通市值": 42010718192.0,
-          "总市值": 47334705616.0,
-          "换手率": 5.4081945419,
-          "封板资金": 74457024,
-          "首次封板时间": "112345",
-          "最后封板时间": "134454",
-          "炸板次数": 20,
-          "涨停统计": "2/2",
-          "连板数": 2,
-          "所属行业": "专用设备"
-        },
-        {
-          "序号": 155,
           "代码": "002008",
           "名称": "大族激光",
           "涨跌幅": 9.9958000183,
@@ -209913,6 +209579,24 @@
           "涨停统计": "2/2",
           "连板数": 2,
           "所属行业": "自动化设"
+        },
+        {
+          "序号": 155,
+          "代码": "002837",
+          "名称": "英维克",
+          "涨跌幅": 9.9881086349,
+          "最新价": 37.0,
+          "成交额": 2231671888,
+          "流通市值": 42010718192.0,
+          "总市值": 47334705616.0,
+          "换手率": 5.4081945419,
+          "封板资金": 74457024,
+          "首次封板时间": "112345",
+          "最后封板时间": "134454",
+          "炸板次数": 20,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "专用设备"
         },
         {
           "序号": 156,
@@ -209970,24 +209654,6 @@
         },
         {
           "序号": 159,
-          "代码": "002792",
-          "名称": "通宇通讯",
-          "涨跌幅": 10.0221729279,
-          "最新价": 24.81,
-          "成交额": 791265552,
-          "流通市值": 8430697413.36,
-          "总市值": 13016617707.84,
-          "换手率": 9.7600507736,
-          "封板资金": 54202903,
-          "首次封板时间": "112606",
-          "最后封板时间": "112606",
-          "炸板次数": 0,
-          "涨停统计": "1/1",
-          "连板数": 1,
-          "所属行业": "通信设备"
-        },
-        {
-          "序号": 160,
           "代码": "001393",
           "名称": "维通利",
           "涨跌幅": 10.0085058212,
@@ -210005,7 +209671,7 @@
           "所属行业": "电网设备"
         },
         {
-          "序号": 161,
+          "序号": 160,
           "代码": "000510",
           "名称": "新金路",
           "涨跌幅": 9.9871959686,
@@ -210021,6 +209687,24 @@
           "涨停统计": "2/2",
           "连板数": 2,
           "所属行业": "化学原料"
+        },
+        {
+          "序号": 161,
+          "代码": "603773",
+          "名称": "沃格光电",
+          "涨跌幅": 9.993979454,
+          "最新价": 54.81,
+          "成交额": 906056128,
+          "流通市值": 12314635874.730001,
+          "总市值": 12314635874.730001,
+          "换手率": 7.5494894981,
+          "封板资金": 27942138,
+          "首次封板时间": "112918",
+          "最后封板时间": "135030",
+          "炸板次数": 2,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "光学光电"
         },
         {
           "序号": 162,
@@ -210082,6 +209766,24 @@
           "名称": "雷赛智能",
           "涨跌幅": 9.9935522079,
           "最新价": 51.18,
+          "成交额": 5503250688,
+          "流通市值": 71323832077.29,
+          "总市值": 71360526902.88,
+          "换手率": 7.8594450951,
+          "封板资金": 128963206,
+          "首次封板时间": "130000",
+          "最后封板时间": "134939",
+          "炸板次数": 9,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "自动化设"
+        },
+        {
+          "序号": 166,
+          "代码": "002979",
+          "名称": "雷赛智能",
+          "涨跌幅": 9.9935522079,
+          "最新价": 51.18,
           "成交额": 912661264,
           "流通市值": 11468229281.94,
           "总市值": 16174829753.28,
@@ -210095,7 +209797,7 @@
           "所属行业": "自动化设"
         },
         {
-          "序号": 166,
+          "序号": 167,
           "代码": "002371",
           "名称": "北方华创",
           "涨跌幅": 10.0003795624,
@@ -210113,7 +209815,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 167,
+          "序号": 168,
           "代码": "688485",
           "名称": "九州一轨",
           "涨跌幅": 20.0056438446,
@@ -210131,7 +209833,7 @@
           "所属行业": "轨交设备"
         },
         {
-          "序号": 168,
+          "序号": 169,
           "代码": "002290",
           "名称": "禾盛新材",
           "涨跌幅": 10.0143470764,
@@ -210149,7 +209851,7 @@
           "所属行业": "家电零部"
         },
         {
-          "序号": 169,
+          "序号": 170,
           "代码": "002857",
           "名称": "三晖电气",
           "涨跌幅": 10.0229530334,
@@ -210167,7 +209869,7 @@
           "所属行业": "电网设备"
         },
         {
-          "序号": 170,
+          "序号": 171,
           "代码": "002268",
           "名称": "电科网安",
           "涨跌幅": 10.0244503021,
@@ -210185,7 +209887,7 @@
           "所属行业": "计算机设"
         },
         {
-          "序号": 171,
+          "序号": 172,
           "代码": "002484",
           "名称": "江海股份",
           "涨跌幅": 10.0,
@@ -210203,7 +209905,7 @@
           "所属行业": "元件"
         },
         {
-          "序号": 172,
+          "序号": 173,
           "代码": "002929",
           "名称": "润建股份",
           "涨跌幅": 9.9940395355,
@@ -210221,7 +209923,7 @@
           "所属行业": "通信服务"
         },
         {
-          "序号": 173,
+          "序号": 174,
           "代码": "603283",
           "名称": "赛腾股份",
           "涨跌幅": 10.0129365921,
@@ -210239,7 +209941,7 @@
           "所属行业": "自动化设"
         },
         {
-          "序号": 174,
+          "序号": 175,
           "代码": "603163",
           "名称": "圣晖集成",
           "涨跌幅": 10.007440567,
@@ -210255,24 +209957,6 @@
           "涨停统计": "2/2",
           "连板数": 2,
           "所属行业": "专业工程"
-        },
-        {
-          "序号": 175,
-          "代码": "603757",
-          "名称": "大元泵业",
-          "涨跌幅": 10.0,
-          "最新价": 36.85,
-          "成交额": 332237056,
-          "流通市值": 6874266494.150001,
-          "总市值": 6874266494.150001,
-          "换手率": 4.9562058449,
-          "封板资金": 5048450,
-          "首次封板时间": "130042",
-          "最后封板时间": "140406",
-          "炸板次数": 7,
-          "涨停统计": "2/2",
-          "连板数": 2,
-          "所属行业": "通用设备"
         },
         {
           "序号": 176,
@@ -210294,6 +209978,24 @@
         },
         {
           "序号": 177,
+          "代码": "603757",
+          "名称": "大元泵业",
+          "涨跌幅": 10.0,
+          "最新价": 36.85,
+          "成交额": 332237056,
+          "流通市值": 6874266494.150001,
+          "总市值": 6874266494.150001,
+          "换手率": 4.9562058449,
+          "封板资金": 5048450,
+          "首次封板时间": "130042",
+          "最后封板时间": "140406",
+          "炸板次数": 7,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "通用设备"
+        },
+        {
+          "序号": 178,
           "代码": "002916",
           "名称": "深南电路",
           "涨跌幅": 9.9991102219,
@@ -210311,7 +210013,7 @@
           "所属行业": "元件"
         },
         {
-          "序号": 178,
+          "序号": 179,
           "代码": "603226",
           "名称": "菲林格尔",
           "涨跌幅": 9.9953069687,
@@ -210329,7 +210031,7 @@
           "所属行业": "家居用品"
         },
         {
-          "序号": 179,
+          "序号": 180,
           "代码": "002025",
           "名称": "航天电器",
           "涨跌幅": 10.0072383881,
@@ -210347,7 +210049,7 @@
           "所属行业": "军工电子"
         },
         {
-          "序号": 180,
+          "序号": 181,
           "代码": "000962",
           "名称": "东方钽业",
           "涨跌幅": 9.9904556274,
@@ -210365,7 +210067,7 @@
           "所属行业": "小金属"
         },
         {
-          "序号": 181,
+          "序号": 182,
           "代码": "003031",
           "名称": "中瓷电子",
           "涨跌幅": 9.9987096786,
@@ -210383,7 +210085,7 @@
           "所属行业": "通信设备"
         },
         {
-          "序号": 182,
+          "序号": 183,
           "代码": "603950",
           "名称": "长源东谷",
           "涨跌幅": 9.9927587509,
@@ -210399,24 +210101,6 @@
           "涨停统计": "2/2",
           "连板数": 2,
           "所属行业": "汽车零部"
-        },
-        {
-          "序号": 183,
-          "代码": "300461",
-          "名称": "田中精机",
-          "涨跌幅": 20.0054283142,
-          "最新价": 44.21,
-          "成交额": 710657472,
-          "流通市值": 6397684671.97,
-          "总市值": 6964785573.32,
-          "换手率": 12.0282278061,
-          "封板资金": 4544788,
-          "首次封板时间": "130115",
-          "最后封板时间": "140030",
-          "炸板次数": 5,
-          "涨停统计": "2/2",
-          "连板数": 2,
-          "所属行业": "自动化设"
         },
         {
           "序号": 184,
@@ -210438,6 +210122,24 @@
         },
         {
           "序号": 185,
+          "代码": "300461",
+          "名称": "田中精机",
+          "涨跌幅": 20.0054283142,
+          "最新价": 44.21,
+          "成交额": 710657472,
+          "流通市值": 6397684671.97,
+          "总市值": 6964785573.32,
+          "换手率": 12.0282278061,
+          "封板资金": 4544788,
+          "首次封板时间": "130115",
+          "最后封板时间": "140030",
+          "炸板次数": 5,
+          "涨停统计": "2/2",
+          "连板数": 2,
+          "所属行业": "自动化设"
+        },
+        {
+          "序号": 186,
           "代码": "605118",
           "名称": "力鼎光电",
           "涨跌幅": 10.0215053558,
@@ -210455,7 +210157,7 @@
           "所属行业": "计算机设"
         },
         {
-          "序号": 186,
+          "序号": 187,
           "代码": "603303",
           "名称": "得邦照明",
           "涨跌幅": 9.9816846848,
@@ -210473,7 +210175,7 @@
           "所属行业": "照明设备"
         },
         {
-          "序号": 187,
+          "序号": 188,
           "代码": "603986",
           "名称": "兆易创新",
           "涨跌幅": 9.9981594086,
@@ -210491,7 +210193,7 @@
           "所属行业": "半导体"
         },
         {
-          "序号": 188,
+          "序号": 189,
           "代码": "603052",
           "名称": "可川科技",
           "涨跌幅": 10.0123996735,
@@ -210509,7 +210211,7 @@
           "所属行业": "消费电子"
         },
         {
-          "序号": 189,
+          "序号": 190,
           "代码": "000676",
           "名称": "智度股份",
           "涨跌幅": 10.0628929138,
@@ -210527,7 +210229,7 @@
           "所属行业": "广告营销"
         },
         {
-          "序号": 190,
+          "序号": 191,
           "代码": "600371",
           "名称": "万向德农",
           "涨跌幅": 10.0358428955,
@@ -210545,7 +210247,7 @@
           "所属行业": "种植业"
         },
         {
-          "序号": 191,
+          "序号": 192,
           "代码": "601908",
           "名称": "京运通",
           "涨跌幅": 10.0401611328,
@@ -210563,7 +210265,7 @@
           "所属行业": "电力"
         },
         {
-          "序号": 192,
+          "序号": 193,
           "代码": "600467",
           "名称": "好当家",
           "涨跌幅": 10.0,
@@ -210581,7 +210283,7 @@
           "所属行业": "渔业"
         },
         {
-          "序号": 193,
+          "序号": 194,
           "代码": "002026",
           "名称": "山东威达",
           "涨跌幅": 9.9664993286,
@@ -210599,7 +210301,7 @@
           "所属行业": "通用设备"
         },
         {
-          "序号": 194,
+          "序号": 195,
           "代码": "688629",
           "名称": "华丰科技",
           "涨跌幅": 20.0,
@@ -210617,7 +210319,7 @@
           "所属行业": "军工电子"
         },
         {
-          "序号": 195,
+          "序号": 196,
           "代码": "603809",
           "名称": "豪能股份",
           "涨跌幅": 10.0123605728,
@@ -210635,7 +210337,7 @@
           "所属行业": "汽车零部"
         },
         {
-          "序号": 196,
+          "序号": 197,
           "代码": "603739",
           "名称": "蔚蓝生物",
           "涨跌幅": 9.9826383591,
@@ -210653,7 +210355,7 @@
           "所属行业": "化学制品"
         },
         {
-          "序号": 197,
+          "序号": 198,
           "代码": "300873",
           "名称": "海晨股份",
           "涨跌幅": 20.018535614,
@@ -210671,7 +210373,7 @@
           "所属行业": "物流"
         },
         {
-          "序号": 198,
+          "序号": 199,
           "代码": "920025",
           "名称": "凯达重工",
           "涨跌幅": 29.9741592407,
@@ -210689,7 +210391,7 @@
           "所属行业": "专用设备"
         },
         {
-          "序号": 199,
+          "序号": 200,
           "代码": "002971",
           "名称": "和远气体",
           "涨跌幅": 9.9871959686,
@@ -210707,15 +210409,15 @@
           "所属行业": "化学制品"
         },
         {
-          "序号": 200,
+          "序号": 201,
           "代码": "920593",
           "名称": "鼎智科技",
-          "涨跌幅": 29.9353904724,
+          "涨跌幅": 10.0120630264,
           "最新价": 18.1,
-          "成交额": 249007688,
-          "流通市值": 2935001988.6000004,
-          "总市值": 3443450283.2000003,
-          "换手率": 9.5828895569,
+          "成交额": 200790185,
+          "流通市值": 6572929865.28,
+          "总市值": 6582246911.999999,
+          "换手率": 3.1901905537,
           "封板资金": 1903631,
           "首次封板时间": "140053",
           "最后封板时间": "145226",
@@ -210725,7 +210427,7 @@
           "所属行业": "自动化设"
         },
         {
-          "序号": 201,
+          "序号": 202,
           "代码": "002150",
           "名称": "正泰电源",
           "涨跌幅": 10.0120630264,
@@ -210743,7 +210445,7 @@
           "所属行业": "光伏设备"
         },
         {
-          "序号": 202,
+          "序号": 203,
           "代码": "688627",
           "名称": "精智达",
           "涨跌幅": 19.9990386963,
@@ -210761,7 +210463,7 @@
           "所属行业": "通用设备"
         },
         {
-          "序号": 203,
+          "序号": 204,
           "代码": "000922",
           "名称": "佳电股份",
           "涨跌幅": 10.0552482605,
@@ -210779,26 +210481,8 @@
           "所属行业": "电机Ⅱ"
         },
         {
-          "序号": 204,
-          "代码": "002384",
-          "名称": "东山精密",
-          "涨跌幅": 10.0037603378,
-          "最新价": 87.75,
-          "成交额": 15377768960,
-          "流通市值": 121649731193.25,
-          "总市值": 170850008160.0,
-          "换手率": 13.1188392639,
-          "封板资金": 414066627,
-          "首次封板时间": "140524",
-          "最后封板时间": "140524",
-          "炸板次数": 0,
-          "涨停统计": "2/2",
-          "连板数": 2,
-          "所属行业": "元件"
-        },
-        {
           "序号": 205,
-          "代码": "603663",
+          "代码": "002384",
           "名称": "三祥新材",
           "涨跌幅": 9.9924869537,
           "最新价": 29.28,
@@ -211105,7 +210789,7 @@
         {
           "序号": 222,
           "代码": "002774",
-          "名称": "快意电梯",
+          "名称": "快衣利",
           "涨跌幅": 10.0,
           "最新价": 16.5,
           "成交额": 193542067,
@@ -212136,7 +211820,7 @@
       ]
     },
     "failed_2026-12-01": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
@@ -212825,7 +212509,7 @@
       ]
     },
     "limits_2026-12-01": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
@@ -214000,7 +213684,7 @@
       ]
     },
     "lhb_2026-12-01": {
-      "fetched_at": "2026-12-02T02:05:52.467208+08:00",
+      "fetched_at": "2026-12-02T03:50:14.153264+08:00",
       "rows": [
         {
           "序号": 1,
@@ -215065,6 +214749,28 @@
           "上榜日期": "2026-12-01T00:00:00.000"
         }
       ]
+    },
+    "price_BK1235": {
+      "fetched_at": "2026-12-02T03:50:34.895345+08:00",
+      "rows": [
+        {
+          "date": "2026-12-01",
+          "close": 2003.58,
+          "return_pct": 0.19,
+          "turnover_yuan": 11040095870.0,
+          "turnover_pct": 1.95
+        }
+      ]
+    },
+    "flow_BK1235": {
+      "fetched_at": "2026-12-02T03:50:34.895345+08:00",
+      "rows": [
+        {
+          "date": "2026-12-01",
+          "net_yuan": 0.0,
+          "net_ratio_pct": 0.0
+        }
+      ]
     }
   },
   "sources": [
@@ -215083,9 +214789,13 @@
     {
       "name": "上交所ETF份额",
       "url": "https://www.sse.com.cn/assortment/fund/etf/list/scale/"
+    },
+    {
+      "name": "东财实时快照备用源",
+      "url": "https://push2.eastmoney.com/api/qt/stock/get"
     }
   ],
-  "sector_mode": "completed_ranking_fallback",
+  "sector_mode": "completed_history",
   "sector_ranking_updated_at": "2026-11-13T23:43:26.120362+08:00",
   "sector_ranking_source": "同花顺行业资金流排名（AKShare备用）"
 }
