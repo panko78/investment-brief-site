@@ -1,18 +1,14 @@
 {
-  "updated_at": "2026-12-03 07:23",
+  "updated_at": "2026-12-03 08:59",
   "liquidity": {
     "status": "多源校验更新正常",
     "freshness": {
-      "margin_as_of": "2026-12-01",
+      "margin_as_of": "2026-12-02",
       "turnover_as_of": "2026-12-02",
       "sh_index_as_of": "2026-12-02",
-      "checked_at": "2026-12-03 07:22"
+      "checked_at": "2026-12-03 08:58"
     },
     "margin_series": [
-      {
-        "date": "2026-10-21",
-        "margin_balance": 24791.31
-      },
       {
         "date": "2026-10-22",
         "margin_balance": 24556.92
@@ -128,6 +124,10 @@
       {
         "date": "2026-12-01",
         "margin_balance": 22171.78
+      },
+      {
+        "date": "2026-12-02",
+        "margin_balance": 22328.64
       }
     ],
     "turnover_series": [
@@ -519,12 +519,17 @@
         "date": "2026-12-01",
         "margin_balance": 22171.78,
         "turnover": 18989.38
+      },
+      {
+        "date": "2026-12-02",
+        "margin_balance": 22328.64,
+        "turnover": 18178.15
       }
     ],
     "high_30d": {
       "margin_balance": {
-        "date": "2026-10-21",
-        "margin_balance": 24791.31
+        "date": "2026-10-22",
+        "margin_balance": 24556.92
       },
       "turnover": {
         "date": "2026-11-30",
@@ -1481,19 +1486,19 @@
     }
   },
   "data_quality": {
-    "checked_at": "2026-12-03T07:23:30.711918+08:00",
+    "checked_at": "2026-12-03T08:59:50.441927+08:00",
     "expected_market_date": "2026-12-02",
     "sh_index_as_of": "2026-12-02",
     "turnover_as_of": "2026-12-02",
-    "margin_as_of": "2026-12-01",
+    "margin_as_of": "2026-12-02",
     "modules": {
       "liquidity": {
         "status": "ok",
         "expected_date": "2026-12-02",
         "sh_index_as_of": "2026-12-02",
         "turnover_as_of": "2026-12-02",
-        "margin_as_of": "2026-12-01",
-        "checked_at": "2026-12-03 07:22"
+        "margin_as_of": "2026-12-02",
+        "checked_at": "2026-12-03 08:58"
       },
       "sectors": {
         "status": "ok",
@@ -1538,7 +1543,7 @@
     "market_details": {
       "status": "ok",
       "data_date": "2026-12-02",
-      "updated_at": "2026-12-03T07:23:30.050452+08:00",
+      "updated_at": "2026-12-03T08:59:49.765273+08:00",
       "sector_mode": "completed_ranking_fallback",
       "usable_sectors": 20,
       "usable_stocks": 5,
@@ -1550,7 +1555,7 @@
       "etf_as_of": "2026-12-02",
       "etf_current_day_available": true,
       "etf_change_rows": 939,
-      "transient_request_errors": 1
+      "transient_request_errors": 0
     },
     "warnings": [
       "brief.json 仍为较早日期 2026-12-02；核心行情模块不受影响"
